@@ -36,7 +36,7 @@ three digital pins.
 
 | Item | Value |
 |---|---|
-| Top cell / GDS | `B26_A` · `FINAL/openroad/out_integration/B26_A_filled4.gds` |
+| Top cell / GDS | `B26_A` · `FINAL/openroad/out_integration/B26_A_hier.gds` (hierarchical, no density fill: the organizers add the fill at integration) |
 | Navigator core | `GRADIENT_NAV2_V3`, 460.9 × 387.0 µm |
 | Supply / power | 5.0 V · ~74 mW |
 | Pins | 19: S1P…S4N (8 analog sensor inputs), X Y Z (3 analog test points), XP XN YP YN ZP ZN (6 digital outputs), VDD, VSS |
@@ -71,9 +71,12 @@ and the six output pins). The analysis scripts next to each bench
 | <img src="FINAL/reportes/figuras/apunta_esfera.png" width="520"> | <img src="FINAL/reportes/figuras/apunta_distancia.png" width="420"> |
 | Pin raised over the whole sphere vs. a perfect chip: **97.1 %** agreement at 0.29 T/m, 87.0 % at 31 mT/m | Right sector vs. magnet distance: **95.7 %** at 3 mm, 89.6 % at 12 mm, never undecided |
 
-Physical verification: `B26_A_filled4` is DRC clean on the GF180MCU KLayout
-sign-off deck (deep mode, with and without connectivity) and LVS clean
-(netgen, *"Circuits match uniquely"*).
+Physical verification of `B26_A_hier.gds`: DRC clean on the GF180MCU KLayout
+sign-off deck (deep mode, with and without connectivity), and LVS clean
+hierarchically (magic extraction with the organizers' options, netgen against
+`B26_A_lvs_hier.spice`: *"Circuits match uniquely"*). Its geometry is checked
+layer by layer to be identical to the flat layout it replaces
+(`FINAL/openroad/scripts/gds_jerarquico.py`).
 
 ### Reproducing a sweep
 
