@@ -78,6 +78,15 @@ hierarchically (magic extraction with the organizers' options, netgen against
 layer by layer to be identical to the flat layout it replaces
 (`FINAL/openroad/scripts/gds_jerarquico.py`).
 
+The final schematic is `FINAL/XSCHEM/B26_A.sch` (core: `FINAL/XSCHEM_v3/GRADIENT_NAV2_V3.sch`).
+Its netlist, exactly as xschem writes it, and the netlist magic extracts from
+`B26_A_hier.gds`, unedited, also pass netgen with *"Circuits match uniquely"*
+(`FINAL/openroad/scripts/lvs_crudo.py`). Both run on the same stimulus in
+`FINAL/XSCHEM/TEST_TOTAL/test_B26A_final.sch` (`./run_b26a_final.sh`): over
+three 361-point field sweeps (2 % and 50 ppm dR/R, two planes), the six digital
+outputs agree at **100 %** of the points, and X/Y/Z differ by at most 0.26 mV
+(`datos_b26a_final/resumen.txt`, `comparacion.png`).
+
 ### Reproducing a sweep
 
 Inside the IIC-OSIC-TOOLS container (setup: [`docs/CHIPATHON_TEMPLATE_README.md`](docs/CHIPATHON_TEMPLATE_README.md)):
