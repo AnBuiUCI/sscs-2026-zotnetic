@@ -1,0 +1,39 @@
+ancho  (2 % dR/R, X-Z plane, 361 points)
+  XP  same logic level 100.00 %
+  XN  same logic level 100.00 %
+  YP  same logic level 100.00 %
+  YN  same logic level 100.00 %
+  ZP  same logic level 100.00 %
+  ZN  same logic level 100.00 %
+  all six at once      100.00 %
+  X  max |esq - lay| =    0.120 mV
+  Y  max |esq - lay| =    0.120 mV
+  Z  max |esq - lay| =    0.258 mV
+  supply current  esq 14.7521 mA   lay 14.7300 mA   (max diff 904.52 uA)
+
+fino  (50 ppm dR/R, X-Z plane, 361 points)
+  XP  same logic level 100.00 %
+  XN  same logic level 100.00 %
+  YP  same logic level 100.00 %
+  YN  same logic level 100.00 %
+  ZP  same logic level 100.00 %
+  ZN  same logic level 100.00 %
+  all six at once      100.00 %
+  X  max |esq - lay| =    0.120 mV
+  Y  max |esq - lay| =    0.120 mV
+  Z  max |esq - lay| =    0.073 mV
+  supply current  esq 14.9711 mA   lay 14.9750 mA   (max diff 916.74 uA)
+
+plano_xy  (2 % dR/R, X-Y plane, 361 points)
+  XP  same logic level 100.00 %
+  XN  same logic level 100.00 %
+  YP  same logic level 100.00 %
+  YN  same logic level 100.00 %
+  ZP  same logic level 100.00 %
+  ZN  same logic level 100.00 %
+  all six at once      100.00 %
+  X  max |esq - lay| =    0.073 mV
+  Y  max |esq - lay| =    0.120 mV
+  Z  max |esq - lay| =    0.190 mV
+  supply current  esq 14.7286 mA   lay 14.6490 mA   (max diff 909.35 uA)
+

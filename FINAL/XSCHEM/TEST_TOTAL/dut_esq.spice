@@ -1,0 +1,5 @@
+* DUT = the FINAL schematic, XSCHEM/B26_A_19pin.sch (B26_A.sch in the repo), exactly as xschem writes it
+* (run_b26a_final.sh exports it with top_is_subckt=1; the file is not edited).
+* .subckt B26_A_19pin S1P S1N S2P S2N S3P S3N S4P S4N XP_OUT X XN_OUT YP_OUT Y YN_OUT ZP_OUT Z ZN_OUT VDD VSS
+.include ../simulation/lvs/B26_A_19pin.spice
+XDUT S1P S1N S2P S2N S3P S3N S4P S4N XP X XN YP Y YN ZP Z ZN VDDD GND B26_A_19pin

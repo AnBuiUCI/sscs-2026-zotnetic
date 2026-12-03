@@ -1,0 +1,20 @@
+* DUT = the LAYOUT, openroad/out_integration/B26_A_hier.gds, as magic extracts it
+* with the organizers' recipe (openroad/scripts/lvs_jerarquico.py). The file is
+* magic's output copied byte for byte; nothing in it is edited.
+*
+* B26_A has 73 ports: the 19 of the design plus the pad-control pins of the six
+* digital pads. Inside the layout those are tied to VDD (*_OE) or to VSS (CS, IE,
+* PD, PDRV0, PDRV1, PU, SL) -- netgen reports them as shorted -- so here they go
+* to the same supply. The six *_IN are unconnected in the layout (the input
+* buffers of output pads) and are left as their own nodes with 1 Gohm to ground.
+.include ../../openroad/out_integration/B26_A_hier_extracted.spice
+XDUT S1N S1P S2N S2P S3N S3P S4N S4P VDDD GND X GND GND nc_XN_IN VDDD XN GND GND GND GND
++ GND GND GND nc_XP_IN VDDD XP GND GND GND GND GND Y GND GND nc_YN_IN VDDD YN GND GND GND
++ GND GND GND GND nc_YP_IN VDDD YP GND GND GND GND GND Z GND GND nc_ZN_IN VDDD ZN GND GND
++ GND GND GND GND GND nc_ZP_IN VDDD ZP GND GND GND GND GND B26_A
+Rnc_XN nc_XN_IN 0 1G
+Rnc_XP nc_XP_IN 0 1G
+Rnc_YN nc_YN_IN 0 1G
+Rnc_YP nc_YP_IN 0 1G
+Rnc_ZN nc_ZN_IN 0 1G
+Rnc_ZP nc_ZP_IN 0 1G

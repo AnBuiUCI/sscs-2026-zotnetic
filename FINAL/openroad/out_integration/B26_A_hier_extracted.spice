@@ -1,0 +1,1038 @@
+* NGSPICE file created from B26_A.ext - technology: gf180mcuD
+
+.subckt Unnamed_3681 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3724 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt Unnamed_3697 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_3672 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3715 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3708 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3393 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.6p pd=10.52u as=4.4p ps=20.88u w=10u l=1u M=2
+.ends
+
+.subckt Unnamed_3466 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.3p pd=5.52u as=2.2p ps=10.88u w=5u l=1u M=2
+.ends
+
+.subckt Unnamed_3663 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=1.3p ps=5.52u w=5u l=1u M=3
+.ends
+
+.subckt Unnamed_3489 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.3p pd=5.52u as=2.2p ps=10.88u w=5u l=1u M=4
+.ends
+
+.subckt Unnamed_3706 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3729 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3711 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3457 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=1.3p ps=5.52u w=5u l=1u M=2
+.ends
+
+.subckt Unnamed_3691 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3704 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3734 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3727 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3702 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3732 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3682 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3510 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.3p pd=5.52u as=2.2p ps=10.88u w=5u l=1u M=4
+.ends
+
+.subckt Unnamed_3725 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt Unnamed_3700 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3698 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3730 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3680 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3593 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1u M=4
+.ends
+
+.subckt Unnamed_3716 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3709 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3671 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3467 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.3p pd=5.52u as=2.2p ps=10.88u w=5u l=1u M=2
+.ends
+
+.subckt Unnamed_3707 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3442 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=1.3p ps=5.52u w=5u l=1u M=2
+.ends
+
+.subckt Unnamed_3582 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.65p pd=3.02u as=0.65p ps=3.02u w=2.5u l=1u M=4
+.ends
+
+.subckt Unnamed_3545 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1u M=2
+.ends
+
+.subckt Unnamed_3705 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3735 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3728 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3710 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3419 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.6p pd=10.52u as=4.4p ps=20.88u w=10u l=1u M=2
+.ends
+
+.subckt Unnamed_3690 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3703 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3733 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3726 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3639 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.6p pd=10.52u as=4.4p ps=20.88u w=10u l=1u M=3
+.ends
+
+.subckt Unnamed_3701 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3699 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3564 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=0.65p ps=3.02u w=2.5u l=1u M=2
+.ends
+
+.subckt Unnamed_3731 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt COMP VSS VDD INP a_16710_404# a_16302_3944# a_5010_3944# a_4650_404# INN OUT
+XUnnamed_3681_0 m2_368_3268# VDD Unnamed_3682_0/a_n74_0# VDD Unnamed_3681
+XUnnamed_3724_0 m2_13720_2872# m2_8626_3004# m2_9074_2476# VSS Unnamed_3724
+XUnnamed_3697_0 m2_668_3400# VDD m2_668_3400# VDD Unnamed_3697
+XUnnamed_3672_0 m2_668_3400# Unnamed_3672_0/a_n74_0# m2_328_1816# VDD Unnamed_3672
+XUnnamed_3715_0 m2_14184_3136# m2_9074_2476# m2_8626_3004# VDD Unnamed_3715
+XUnnamed_3708_0 m2_328_1816# Unnamed_3709_0/a_214_0# a_4650_404# VSS Unnamed_3708
+XUnnamed_3393_0 INP a_5010_3944# m2_6842_2080# VDD Unnamed_3393
+XUnnamed_3466_0 m2_668_3400# m2_7514_2344# m2_9074_2476# VDD Unnamed_3466
+XUnnamed_3663_0 m2_9738_2608# VSS OUT VSS Unnamed_3663
+XUnnamed_3489_0 m2_9074_2476# VDD m2_7514_2344# VDD Unnamed_3489
+XUnnamed_3706_0 m2_368_3268# VDD Unnamed_3707_0/a_n74_0# VDD Unnamed_3706
+XUnnamed_3729_0 m2_328_1816# Unnamed_3730_0/a_214_0# m2_14184_3136# VSS Unnamed_3729
+XUnnamed_3711_0 m2_1060_1948# VSS Unnamed_3711_0/a_214_0# VSS Unnamed_3711
+XUnnamed_3457_0 INN a_4650_404# m2_7514_2344# VSS Unnamed_3457
+XUnnamed_3691_0 m2_1060_1948# VSS Unnamed_3691_0/a_214_0# VSS Unnamed_3691
+XUnnamed_3704_0 m2_368_3268# VDD Unnamed_3705_0/a_n74_0# VDD Unnamed_3704
+XUnnamed_3734_0 m2_328_1816# Unnamed_3735_0/a_214_0# a_16710_404# VSS Unnamed_3734
+XUnnamed_3727_0 m2_668_3400# Unnamed_3727_0/a_n74_0# a_16302_3944# VDD Unnamed_3727
+XUnnamed_3702_0 m2_668_3400# Unnamed_3702_0/a_n74_0# m2_668_3400# VSS Unnamed_3702
+XUnnamed_3732_0 m2_668_3400# Unnamed_3732_0/a_n74_0# m2_13720_2872# VDD Unnamed_3732
+XUnnamed_3682_0 m2_668_3400# Unnamed_3682_0/a_n74_0# m2_1060_1948# VDD Unnamed_3682
+XUnnamed_3510_0 m2_9074_2476# VDD m2_6402_3136# VDD Unnamed_3510
+XUnnamed_3725_0 m2_13720_2872# m2_9738_2608# m2_10190_2740# VSS Unnamed_3725
+XUnnamed_3700_0 m2_668_3400# VSS Unnamed_3703_0/a_n74_0# VSS Unnamed_3700
+XUnnamed_3698_0 m2_368_3268# VDD Unnamed_3699_0/a_n74_0# VDD Unnamed_3698
+XUnnamed_3730_0 m2_1060_1948# VSS Unnamed_3730_0/a_214_0# VSS Unnamed_3730
+XUnnamed_3680_0 m2_328_1816# VSS m2_328_1816# VSS Unnamed_3680
+XUnnamed_3593_0 m2_8626_3004# VSS m2_6842_2080# VSS Unnamed_3593
+XUnnamed_3716_0 m2_14184_3136# m2_10190_2740# m2_9738_2608# VDD Unnamed_3716
+XUnnamed_3709_0 m2_1060_1948# VSS Unnamed_3709_0/a_214_0# VSS Unnamed_3709
+XUnnamed_3671_0 m2_368_3268# VDD Unnamed_3672_0/a_n74_0# VDD Unnamed_3671
+XUnnamed_3467_0 m2_668_3400# m2_6402_3136# m2_10190_2740# VDD Unnamed_3467
+XUnnamed_3707_0 m2_668_3400# Unnamed_3707_0/a_n74_0# a_5010_3944# VDD Unnamed_3707
+XUnnamed_3442_0 INP a_4650_404# m2_6402_3136# VSS Unnamed_3442
+XUnnamed_3582_0 m2_8626_3004# VSS m2_7790_2212# VSS Unnamed_3582
+XUnnamed_3545_0 m2_328_1816# m2_7790_2212# m2_8626_3004# VSS Unnamed_3545
+XUnnamed_3705_0 m2_668_3400# Unnamed_3705_0/a_n74_0# a_5010_3944# VDD Unnamed_3705
+XUnnamed_3735_0 a_16710_404# VSS Unnamed_3735_0/a_214_0# VSS Unnamed_3735
+XUnnamed_3728_0 m2_14184_3136# a_16302_3944# m2_14184_3136# VDD Unnamed_3728
+XUnnamed_3710_0 m2_328_1816# Unnamed_3711_0/a_214_0# a_4650_404# VSS Unnamed_3710
+XUnnamed_3419_0 INN a_5010_3944# m2_7790_2212# VDD Unnamed_3419
+XUnnamed_3690_0 m2_328_1816# Unnamed_3691_0/a_214_0# m2_1060_1948# VSS Unnamed_3690
+XUnnamed_3703_0 m2_668_3400# Unnamed_3703_0/a_n74_0# m2_368_3268# VSS Unnamed_3703
+XUnnamed_3733_0 m2_13720_2872# a_16710_404# m2_13720_2872# VSS Unnamed_3733
+XUnnamed_3726_0 a_16302_3944# VDD Unnamed_3727_0/a_n74_0# VDD Unnamed_3726
+XUnnamed_3639_0 m2_10190_2740# VDD OUT VDD Unnamed_3639
+XUnnamed_3701_0 m2_668_3400# VSS Unnamed_3702_0/a_n74_0# VSS Unnamed_3701
+XUnnamed_3699_0 m2_668_3400# Unnamed_3699_0/a_n74_0# m2_368_3268# VDD Unnamed_3699
+XUnnamed_3564_0 m2_328_1816# m2_6842_2080# m2_9738_2608# VSS Unnamed_3564
+XUnnamed_3731_0 m2_368_3268# VDD Unnamed_3732_0/a_n74_0# VDD Unnamed_3731
+X0 m2_6842_2080# OUT cap_mim_2f0_m4m5_noshield c_width=20u c_length=10u
+X1 OUT m2_6402_3136# cap_mim_2f0_m4m5_noshield c_width=20u c_length=10u
+.ends
+
+.subckt Unnamed_589 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.0912p pd=5.84u as=0.6448p ps=3u w=2.48u l=1u M=2
+.ends
+
+.subckt Unnamed_836 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.308p pd=2.28u as=0.308p ps=2.28u w=0.7u l=1u
+.ends
+
+.subckt Unnamed_829 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_859 a_14_n116# a_134_0# a_n74_0# VSUBS
+X0 a_134_0# a_14_n116# a_n74_0# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.5808p ps=3.52u w=1.32u l=0.6u
+.ends
+
+.subckt Unnamed_857 a_14_n116# a_134_0# a_n74_0# VSUBS
+X0 a_134_0# a_14_n116# a_n74_0# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.5808p ps=3.52u w=1.32u l=0.6u
+.ends
+
+.subckt Unnamed_825 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.5456p pd=3.36u as=0.5456p ps=3.36u w=1.24u l=1u
+.ends
+
+.subckt Unnamed_720 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.0912p pd=5.84u as=0.6448p ps=3u w=2.48u l=1u M=2
+.ends
+
+.subckt Unnamed_848 a_14_n116# a_n74_0# a_114_0# w_n192_n120#
+X0 a_114_0# a_14_n116# a_n74_0# w_n192_n120# pfet_05v0 ad=0.8052p pd=4.54u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt Unnamed_860 a_14_n116# a_n74_0# a_114_0# w_n192_n120#
+X0 a_114_0# a_14_n116# a_n74_0# w_n192_n120# pfet_05v0 ad=0.8052p pd=4.54u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt Unnamed_656 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=0.88p pd=4.88u as=0.52p ps=2.52u w=2u l=1u M=2
+.ends
+
+.subckt Unnamed_816 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_839 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.308p pd=2.28u as=0.308p ps=2.28u w=0.7u l=1u
+.ends
+
+.subckt Unnamed_807 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.5456p pd=3.36u as=0.5456p ps=3.36u w=1.24u l=1u
+.ends
+
+.subckt Unnamed_837 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.308p pd=2.28u as=0.308p ps=2.28u w=0.7u l=1u
+.ends
+
+.subckt Unnamed_613 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.0912p pd=5.84u as=0.6448p ps=3u w=2.48u l=1u M=2
+.ends
+
+.subckt Unnamed_680 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.0912p pd=5.84u as=0.6448p ps=3u w=2.48u l=1u M=2
+.ends
+
+.subckt Unnamed_858 a_14_n116# a_n74_0# a_114_0# w_n192_n120#
+X0 a_114_0# a_14_n116# a_n74_0# w_n192_n120# pfet_05v0 ad=0.8052p pd=4.54u as=0.8052p ps=4.54u w=1.83u l=0.5u
+.ends
+
+.subckt Unnamed_840 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.5456p pd=3.36u as=0.5456p ps=3.36u w=1.24u l=1u
+.ends
+
+.subckt Unnamed_524 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.52p pd=2.52u as=0.88p ps=4.88u w=2u l=1u M=6
+.ends
+
+.subckt Unnamed_861 a_14_n116# a_134_0# a_n74_0# VSUBS
+X0 a_134_0# a_14_n116# a_n74_0# VSUBS nfet_05v0 ad=0.5808p pd=3.52u as=0.5808p ps=3.52u w=1.32u l=0.6u
+.ends
+
+.subckt Unnamed_824 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.5456p pd=3.36u as=0.5456p ps=3.36u w=1.24u l=1u
+.ends
+
+.subckt Unnamed_817 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.5456p pd=3.36u as=0.5456p ps=3.36u w=1.24u l=1u
+.ends
+
+.subckt Unnamed_815 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_678 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_n74_0# a_14_n116# a_214_0# VSUBS nfet_06v0 ad=1.0912p pd=5.84u as=0.6448p ps=3u w=2.48u l=1u M=2
+.ends
+
+.subckt Unnamed_838 a_14_n116# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n116# a_n74_0# VSUBS nfet_06v0 ad=0.308p pd=2.28u as=0.308p ps=2.28u w=0.7u l=1u
+.ends
+
+.subckt WEIGHT_COMP VSS VDD VD WE OUT_N VA OUT VC VB
+XUnnamed_589_0 VD m2_394_396# WE VSS Unnamed_589
+XUnnamed_836_0 m2_197_396# Unnamed_839_0/a_214_0# Unnamed_837_0/a_n74_0# VSS Unnamed_836
+XUnnamed_829_0 m2_197_396# VDD m2_197_396# VDD Unnamed_829
+XUnnamed_859_0 m2_5856_0# OUT VSS VSS Unnamed_859
+XUnnamed_857_0 WE m2_5856_0# VSS VSS Unnamed_857
+XUnnamed_825_0 m2_197_396# VSS m2_394_396# VSS Unnamed_825
+XUnnamed_720_0 VDD m2_3657_0# WE VSS Unnamed_720
+XUnnamed_848_0 WE VDD m2_5856_0# VDD Unnamed_848
+XUnnamed_860_0 OUT VDD OUT_N VDD Unnamed_860
+XUnnamed_656_0 WE m2_3555_3048# WE VSS Unnamed_656
+XUnnamed_816_0 WE VSS Unnamed_816_0/a_214_0# VSS Unnamed_816
+XUnnamed_839_0 m2_197_396# VSS Unnamed_839_0/a_214_0# VSS Unnamed_839
+XUnnamed_807_0 m2_197_396# VSS m2_1711_3048# VSS Unnamed_807
+XUnnamed_837_0 m2_197_396# Unnamed_837_0/a_n74_0# Unnamed_838_0/a_n74_0# VSS Unnamed_837
+XUnnamed_613_0 VB m2_1711_3048# WE VSS Unnamed_613
+XUnnamed_680_0 VC m2_0_0# WE VSS Unnamed_680
+XUnnamed_858_0 m2_5856_0# VDD OUT VDD Unnamed_858
+XUnnamed_840_0 m2_197_396# VSS m2_3657_0# VSS Unnamed_840
+XUnnamed_524_0 WE VDD WE VDD Unnamed_524
+XUnnamed_861_0 OUT OUT_N VSS VSS Unnamed_861
+XUnnamed_824_0 m2_197_396# VSS m2_0_0# VSS Unnamed_824
+XUnnamed_817_0 m2_197_396# VSS m2_5699_3048# VSS Unnamed_817
+XUnnamed_815_0 WE Unnamed_816_0/a_214_0# m2_3555_3048# VSS Unnamed_815
+XUnnamed_678_0 VA m2_5699_3048# WE VSS Unnamed_678
+XUnnamed_838_0 m2_197_396# Unnamed_838_0/a_n74_0# m2_197_396# VSS Unnamed_838
+.ends
+
+.subckt Unnamed_3532 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=3.3p pd=15.88u as=3.3p ps=15.88u w=7.5u l=1u
+.ends
+
+.subckt Unnamed_3612 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3562 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt Unnamed_3592 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3605 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3500 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3498 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3578 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3582$1 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3610 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_3564$1 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt Unnamed_3523 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3590 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3603 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3553 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.76p pd=8.88u as=1.76p ps=8.88u w=4u l=1u
+.ends
+
+.subckt Unnamed_3583 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3546 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3576 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3521 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3601 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3599 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3581 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3507 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.242p pd=1.98u as=0.242p ps=1.98u w=0.55u l=1u
+.ends
+
+.subckt Unnamed_3574 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_3542 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3615 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3565 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt Unnamed_3540 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=3.74p pd=17.88u as=3.74p ps=17.88u w=8.5u l=1u
+.ends
+
+.subckt Unnamed_3613 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3563 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=1.1p pd=5.88u as=1.1p ps=5.88u w=2.5u l=1u
+.ends
+
+.subckt XRFB_serp a_n128_0# a_15290_1800# a_n352_0#
+X0 a_n128_450# a_15290_900# a_n352_0# ppolyf_u_1k r_width=1u r_length=76.45u
+X1 a_n128_450# a_15290_0# a_n352_0# ppolyf_u_1k r_width=1u r_length=76.45u
+X2 a_n128_1350# a_15290_1800# a_n352_0# ppolyf_u_1k r_width=1u r_length=76.45u
+X3 a_n128_1350# a_15290_900# a_n352_0# ppolyf_u_1k r_width=1u r_length=76.45u
+X4 a_n128_0# a_15290_0# a_n352_0# ppolyf_u_1k r_width=1u r_length=76.45u
+.ends
+
+.subckt Unnamed_3593$1 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3606 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3501 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3499 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3579 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3611 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3524 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3591 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3604 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3554 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.76p pd=8.88u as=1.76p ps=8.88u w=4u l=1u
+.ends
+
+.subckt Unnamed_3584 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3547 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3577 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3522 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=2.2p pd=10.88u as=2.2p ps=10.88u w=5u l=1u
+.ends
+
+.subckt Unnamed_3602 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3575 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3600 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3513 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=0.22p pd=1.88u as=0.22p ps=1.88u w=0.5u l=1u
+.ends
+
+.subckt Unnamed_3580 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3573 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.88p pd=4.88u as=0.88p ps=4.88u w=2u l=1u
+.ends
+
+.subckt Unnamed_3616 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_3541 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=4.4p pd=20.88u as=4.4p ps=20.88u w=10u l=1u
+.ends
+
+.subckt Unnamed_3614 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt OPAM_LIN_flat VSS VDD INN OUT a_4050_404# a_8998_404# a_5126_404# INP a_9582_7262#
+XUnnamed_3532_0 INP m2_797_2842# m2_2561_3634# VSS Unnamed_3532
+XUnnamed_3612_0 m2_668_3370# Unnamed_3612_0/a_n74_0# m2_368_2710# VDD Unnamed_3612
+XUnnamed_3562_0 m2_628_2578# a_4050_404# m2_3868_3238# VSS Unnamed_3562
+XUnnamed_3592_0 m1_8111_3506# VDD OUT VDD Unnamed_3592
+XUnnamed_3605_0 m2_628_2578# Unnamed_3606_0/a_214_0# m2_328_2446# VSS Unnamed_3605
+XUnnamed_3500_0 m2_368_2710# VDD Unnamed_3501_0/a_n74_0# VDD Unnamed_3500
+XUnnamed_3498_0 m2_368_2710# VDD Unnamed_3499_0/a_n74_0# VDD Unnamed_3498
+XUnnamed_3578_0 m2_628_2578# Unnamed_3579_0/a_214_0# m2_7464_3898# VSS Unnamed_3578
+XUnnamed_3582$1_0 m2_6008_2842# a_8998_404# m2_6008_2842# VSS Unnamed_3582$1
+XUnnamed_3610_0 m2_668_3370# VDD m2_668_3370# VDD Unnamed_3610
+XUnnamed_3564$1_0 m2_3868_3238# VSS a_4050_404# VSS Unnamed_3564$1
+XUnnamed_3523_0 m2_628_2578# Unnamed_3524_0/a_214_0# m2_797_2842# VSS Unnamed_3523
+XUnnamed_3590_0 m1_8111_3506# VDD OUT VDD Unnamed_3590
+XUnnamed_3603_0 m2_368_2710# VDD Unnamed_3604_0/a_n74_0# VDD Unnamed_3603
+XUnnamed_3553_0 m2_7464_3898# m2_4385_3898# m2_3868_3238# VDD Unnamed_3553
+XUnnamed_3583_0 m2_628_2578# Unnamed_3584_0/a_214_0# a_8998_404# VSS Unnamed_3583
+XUnnamed_3546_0 m2_4385_3898# VDD m2_3293_3106# VDD Unnamed_3546
+XUnnamed_3576_0 m2_668_3370# Unnamed_3576_0/a_n74_0# a_9582_7262# VDD Unnamed_3576
+XUnnamed_3521_0 m2_628_2578# Unnamed_3522_0/a_214_0# m2_797_2842# VSS Unnamed_3521
+XUnnamed_3601_0 m2_668_3370# Unnamed_3601_0/a_n74_0# m2_628_2578# VDD Unnamed_3601
+XUnnamed_3599_0 m2_5445_3766# VSS OUT VSS Unnamed_3599
+XUnnamed_3581_0 m2_668_3370# Unnamed_3581_0/a_n74_0# m2_6008_2842# VDD Unnamed_3581
+XUnnamed_3507_0 INP m2_837_3898# a_5126_404# VDD Unnamed_3507
+XUnnamed_3574_0 m2_6008_2842# m2_5445_3766# m1_8111_3506# VSS Unnamed_3574
+XUnnamed_3542_0 m2_668_3370# m2_2561_3634# m1_8111_3506# VDD Unnamed_3542
+XUnnamed_3615_0 m2_668_3370# Unnamed_3615_0/a_n74_0# m2_668_3370# VSS Unnamed_3615
+XUnnamed_3565_0 m2_3868_3238# VSS a_5126_404# VSS Unnamed_3565
+XUnnamed_3540_0 INN m2_797_2842# m2_3293_3106# VSS Unnamed_3540
+XUnnamed_3613_0 m2_668_3370# VSS Unnamed_3616_0/a_n74_0# VSS Unnamed_3613
+XUnnamed_3563_0 m2_628_2578# a_5126_404# m2_5445_3766# VSS Unnamed_3563
+XXRFB_serp_0 m1_8111_3506# OUT VSS XRFB_serp
+XUnnamed_3593$1_0 m1_8111_3506# VDD OUT VDD Unnamed_3593$1
+XUnnamed_3606_0 m2_328_2446# VSS Unnamed_3606_0/a_214_0# VSS Unnamed_3606
+XUnnamed_3501_0 m2_668_3370# Unnamed_3501_0/a_n74_0# m2_837_3898# VDD Unnamed_3501
+XUnnamed_3499_0 m2_668_3370# Unnamed_3499_0/a_n74_0# m2_837_3898# VDD Unnamed_3499
+XUnnamed_3579_0 m2_328_2446# VSS Unnamed_3579_0/a_214_0# VSS Unnamed_3579
+XUnnamed_3611_0 m2_368_2710# VDD Unnamed_3612_0/a_n74_0# VDD Unnamed_3611
+XUnnamed_3524_0 m2_328_2446# VSS Unnamed_3524_0/a_214_0# VSS Unnamed_3524
+XUnnamed_3591_0 m1_8111_3506# VDD OUT VDD Unnamed_3591
+XUnnamed_3604_0 m2_668_3370# Unnamed_3604_0/a_n74_0# m2_328_2446# VDD Unnamed_3604
+XUnnamed_3554_0 m2_7464_3898# m1_8111_3506# m2_5445_3766# VDD Unnamed_3554
+XUnnamed_3584_0 a_8998_404# VSS Unnamed_3584_0/a_214_0# VSS Unnamed_3584
+XUnnamed_3547_0 m2_4385_3898# VDD m2_2561_3634# VDD Unnamed_3547
+XUnnamed_3577_0 m2_7464_3898# a_9582_7262# m2_7464_3898# VDD Unnamed_3577
+XUnnamed_3522_0 m2_328_2446# VSS Unnamed_3522_0/a_214_0# VSS Unnamed_3522
+XUnnamed_3602_0 m2_628_2578# VSS m2_628_2578# VSS Unnamed_3602
+XUnnamed_3575_0 a_9582_7262# VDD Unnamed_3576_0/a_n74_0# VDD Unnamed_3575
+XUnnamed_3600_0 m2_368_2710# VDD Unnamed_3601_0/a_n74_0# VDD Unnamed_3600
+XUnnamed_3513_0 INN m2_837_3898# a_4050_404# VDD Unnamed_3513
+XUnnamed_3580_0 m2_368_2710# VDD Unnamed_3581_0/a_n74_0# VDD Unnamed_3580
+XUnnamed_3573_0 m2_6008_2842# m2_3868_3238# m2_4385_3898# VSS Unnamed_3573
+XUnnamed_3616_0 m2_668_3370# Unnamed_3616_0/a_n74_0# m2_368_2710# VSS Unnamed_3616
+XUnnamed_3541_0 m2_668_3370# m2_3293_3106# m2_4385_3898# VDD Unnamed_3541
+XUnnamed_3614_0 m2_668_3370# VSS Unnamed_3615_0/a_n74_0# VSS Unnamed_3614
+X0 a_5126_404# OUT cap_mim_2f0_m4m5_noshield c_width=25u c_length=8u
+X1 OUT m2_2561_3634# cap_mim_2f0_m4m5_noshield c_width=25u c_length=8u
+.ends
+
+.subckt Unnamed_1006 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_983 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_1004 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_999 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_1002 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_997 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_1000 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_995 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_993 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_991 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_1007 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_1005 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_998 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_1003 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_1001 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_996 a_14_n44# a_n74_0# a_214_0# VSUBS
+X0 a_214_0# a_14_n44# a_n74_0# VSUBS nfet_06v0 ad=0.44p pd=2.88u as=0.44p ps=2.88u w=1u l=1u
+.ends
+
+.subckt Unnamed_994 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt Unnamed_992 a_14_n116# a_n74_0# a_214_0# w_n192_n120#
+X0 a_214_0# a_14_n116# a_n74_0# w_n192_n120# pfet_06v0 ad=1.32p pd=6.88u as=1.32p ps=6.88u w=3u l=1u
+.ends
+
+.subckt DECODER VSS VDD XZ XY Y YZ X a_5266_1816# Z a_2186_1816#
+XUnnamed_1006_0 XY Unnamed_1007_0/a_214_0# VSS VSS Unnamed_1006
+XUnnamed_983_0 XY VDD m2_148_946# VDD Unnamed_983
+XUnnamed_1004_0 XY a_5266_1816# VDD VDD Unnamed_1004
+XUnnamed_999_0 XZ Unnamed_999_0/a_n74_0# VDD VDD Unnamed_999
+XUnnamed_1002_0 a_5266_1816# VDD X VDD Unnamed_1002
+XUnnamed_997_0 m2_148_946# a_2186_1816# Unnamed_997_0/a_214_0# VSS Unnamed_997
+XUnnamed_1000_0 YZ Z VSS VSS Unnamed_1000
+XUnnamed_995_0 m2_148_946# a_2186_1816# VDD VDD Unnamed_995
+XUnnamed_993_0 a_2186_1816# Y VSS VSS Unnamed_993
+XUnnamed_991_0 XY m2_148_946# VSS VSS Unnamed_991
+XUnnamed_1007_0 XZ a_5266_1816# Unnamed_1007_0/a_214_0# VSS Unnamed_1007
+XUnnamed_1005_0 XZ a_5266_1816# VDD VDD Unnamed_1005
+XUnnamed_998_0 YZ Z Unnamed_999_0/a_n74_0# VDD Unnamed_998
+XUnnamed_1003_0 a_5266_1816# X VSS VSS Unnamed_1003
+XUnnamed_1001_0 XZ Z VSS VSS Unnamed_1001
+XUnnamed_996_0 YZ Unnamed_997_0/a_214_0# VSS VSS Unnamed_996
+XUnnamed_994_0 YZ a_2186_1816# VDD VDD Unnamed_994
+XUnnamed_992_0 a_2186_1816# VDD Y VDD Unnamed_992
+.ends
+
+.subckt GRADIENT_NAV2_V3 S1N S1P S2N S2P S3N S3P S4N S4P X XN XP Y YN YP Z ZN ZP a_50726_25716#
++ a_29514_25716# a_29514_29266# a_29514_5298# a_50726_29266# a_41362_42917# a_18698_63817#
++ a_51802_29266# a_78658_18858# a_6998_60277# a_18290_42917# a_6038_29266# a_64954_46457#
++ a_29710_46457# a_56258_13656# a_88902_51580# a_55674_25716# a_53254_42917# a_41362_55121#
++ a_10986_29766# a_18698_50581# a_64546_72481# a_6638_46457# a_78074_29766# a_6998_55121#
++ a_73126_29266# a_29710_50581# a_52894_67941# a_85822_58946# a_51802_25716# a_85822_51580#
++ a_7114_29266# a_73126_25716# a_74202_29266# a_11570_18858# a_18290_60277# a_41770_63817#
++ a_11570_13656# DECODER_3/Z a_30070_60277# a_64546_42917# a_18698_67941# a_6638_63817#
++ a_76582_68940# a_78658_13656# a_78074_25716# a_6998_72481# a_18290_55121# a_6038_25716#
++ a_52894_46457# a_55674_5798# a_6638_50581# a_50726_5298# a_74202_25716# a_51802_5298#
++ a_33970_18858# a_33970_37624# a_6038_5298# a_41362_60277# DECODER_1/Z a_64954_63817#
++ a_88902_58946# a_33970_13656# a_10986_25716# a_53254_60277# a_18290_72481# a_64954_50581#
++ a_29710_63817# a_41770_67941# a_56258_37624# a_10986_5798# a_53254_55121# a_30070_72481#
++ a_6638_67941# a_78074_5798# a_28438_25716# DECODER_0/Z a_7114_25716# a_85822_41474#
++ a_73126_5298# a_7114_5298# a_73502_68940# DECODER_2/Z a_28438_29266# a_41770_46457#
++ a_74202_5298# a_56258_18858# a_11570_37624# a_30070_42917# a_64546_60277# a_18698_46457#
++ a_88902_41474# a_78658_37624# a_33386_25716# a_28438_5298# a_6998_42917# a_64546_55121#
++ a_33386_29766# a_41770_50581# a_41362_72481# a_52894_63817# a_64954_67941# a_33386_5798#
++ a_30070_55121# a_53254_72481# a_52894_50581# VDD a_29710_67941# a_55674_29766# VSS
+XCOMP_10 VSS VDD COMP_11/INP a_41770_67941# a_41362_72481# a_30070_72481# a_29710_67941#
++ COMP_6/INN COMP_10/OUT COMP
+XCOMP_11 VSS VDD COMP_11/INP a_64954_67941# a_64546_72481# a_53254_72481# a_52894_67941#
++ COMP_6/INP COMP_11/OUT COMP
+XWEIGHT_COMP_0 VSS VDD DECODER_3/X X XP DECODER_1/X XN DECODER_0/X DECODER_2/X WEIGHT_COMP
+XCOMP_0 VSS VDD COMP_5/INP a_41770_46457# a_41362_42917# a_30070_42917# a_29710_46457#
++ COMP_4/INN COMP_0/OUT COMP
+XWEIGHT_COMP_1 VSS VDD DECODER_3/Z Z ZP DECODER_1/Z ZN DECODER_0/Z DECODER_2/Z WEIGHT_COMP
+XCOMP_1 VSS VDD COMP_3/INN a_18698_63817# a_18290_60277# a_6998_60277# a_6638_63817#
++ COMP_2/INN COMP_1/OUT COMP
+XWEIGHT_COMP_2 VSS VDD DECODER_3/Y Y YP DECODER_1/Y YN DECODER_0/Y DECODER_2/Y WEIGHT_COMP
+XCOMP_2 VSS VDD COMP_3/INP a_41770_63817# a_41362_60277# a_30070_60277# a_29710_63817#
++ COMP_2/INN COMP_2/OUT COMP
+XCOMP_3 VSS VDD COMP_3/INP a_64954_63817# a_64546_60277# a_53254_60277# a_52894_63817#
++ COMP_3/INN COMP_3/OUT COMP
+XCOMP_4 VSS VDD COMP_5/INN a_18698_46457# a_18290_42917# a_6998_42917# a_6638_46457#
++ COMP_4/INN COMP_4/OUT COMP
+XCOMP_5 VSS VDD COMP_5/INP a_64954_46457# a_64546_42917# a_53254_42917# a_52894_46457#
++ COMP_5/INN COMP_5/OUT COMP
+XOPAM_LIN_flat_0 VSS VDD S2N COMP_8/INP a_6038_25716# a_10986_25716# a_7114_25716#
++ S2P a_11570_18858# OPAM_LIN_flat
+XCOMP_6 VSS VDD COMP_6/INP a_18698_67941# a_18290_72481# a_6998_72481# a_6638_67941#
++ COMP_6/INN COMP_6/OUT COMP
+XOPAM_LIN_flat_1 VSS VDD S1N COMP_9/INN a_28438_25716# a_33386_25716# a_29514_25716#
++ S1P a_33970_18858# OPAM_LIN_flat
+XCOMP_7 VSS VDD COMP_8/INP a_64954_50581# a_64546_55121# a_53254_55121# a_52894_50581#
++ COMP_9/INP COMP_7/OUT COMP
+XOPAM_LIN_flat_2 VSS VDD S4N COMP_3/INN a_50726_25716# a_55674_25716# a_51802_25716#
++ S4P a_56258_18858# OPAM_LIN_flat
+XCOMP_8 VSS VDD COMP_8/INP a_41770_50581# a_41362_55121# a_30070_55121# a_29710_50581#
++ COMP_9/INN COMP_8/OUT COMP
+XOPAM_LIN_flat_3 VSS VDD S3N COMP_3/INP a_73126_25716# a_78074_25716# a_74202_25716#
++ S3P a_78658_18858# OPAM_LIN_flat
+XCOMP_9 VSS VDD COMP_9/INP a_18698_50581# a_18290_55121# a_6998_55121# a_6638_50581#
++ COMP_9/INN COMP_9/OUT COMP
+XOPAM_LIN_flat_4 VSS VDD S2N COMP_5/INN a_6038_5298# a_10986_5798# a_7114_5298# S2P
++ a_11570_13656# OPAM_LIN_flat
+XOPAM_LIN_flat_5 VSS VDD S3N COMP_5/INP a_28438_5298# a_33386_5798# a_29514_5298#
++ S3P a_33970_13656# OPAM_LIN_flat
+XOPAM_LIN_flat_6 VSS VDD S2N COMP_6/INN a_73126_29266# a_78074_29766# a_74202_29266#
++ S2P a_78658_37624# OPAM_LIN_flat
+XOPAM_LIN_flat_7 VSS VDD S1N COMP_4/INN a_50726_5298# a_55674_5798# a_51802_5298#
++ S1P a_56258_13656# OPAM_LIN_flat
+XOPAM_LIN_flat_8 VSS VDD S4N COMP_9/INP a_73126_5298# a_78074_5798# a_74202_5298#
++ S4P a_78658_13656# OPAM_LIN_flat
+XDECODER_0 VSS VDD COMP_2/OUT COMP_1/OUT DECODER_0/Y COMP_3/OUT DECODER_0/X a_88902_58946#
++ DECODER_0/Z a_85822_58946# DECODER
+XOPAM_LIN_flat_9 VSS VDD S3N COMP_11/INP a_50726_29266# a_55674_29766# a_51802_29266#
++ S3P a_56258_37624# OPAM_LIN_flat
+XDECODER_1 VSS VDD COMP_0/OUT COMP_4/OUT DECODER_1/Y COMP_5/OUT DECODER_1/X a_88902_41474#
++ DECODER_1/Z a_85822_41474# DECODER
+XDECODER_2 VSS VDD COMP_8/OUT COMP_9/OUT DECODER_2/Y COMP_7/OUT DECODER_2/X a_88902_51580#
++ DECODER_2/Z a_85822_51580# DECODER
+XDECODER_3 VSS VDD COMP_10/OUT COMP_6/OUT DECODER_3/Y COMP_11/OUT DECODER_3/X a_76582_68940#
++ DECODER_3/Z a_73502_68940# DECODER
+XOPAM_LIN_flat_10 VSS VDD S4N COMP_6/INP a_28438_29266# a_33386_29766# a_29514_29266#
++ S4P a_33970_37624# OPAM_LIN_flat
+XOPAM_LIN_flat_11 VSS VDD S1N COMP_2/INN a_6038_29266# a_10986_29766# a_7114_29266#
++ S1P a_11570_37624# OPAM_LIN_flat
+.ends
+
+.subckt GRADIENT_NAV2_V3_DECAP a_45338_44253# w_66212_9228# w_66212_16876# w_88612_33196#
++ w_45340_52361# w_80767_40846# a_21522_29164# a_43922_21862# a_22266_61613# w_43924_16876#
++ w_88612_9228# w_90348_58318# a_45338_61613# w_66212_33196# w_80767_50598# a_21522_21862#
++ a_22266_67339# w_21524_9228# w_440_40917# w_68524_58277# a_80765_42432# w_21524_16876#
++ w_43924_33196# w_68524_69721# a_45338_67339# w_90348_40846# a_746_33594# a_746_41313#
++ w_43924_9228# w_68524_52361# a_22266_49979# a_68522_44253# a_66210_5196# w_90348_50598#
++ w_21524_33196# w_22268_40917# a_80765_59904# a_45338_49979# a_90346_42432# a_80765_49966#
++ a_88610_5196# a_68522_61613# a_21522_5196# w_45340_40917# a_68522_67339# w_440_58277#
++ a_90346_59904# a_90346_49966# a_43922_5196# w_78028_67958# w_440_69721# w_440_9228#
++ w_440_16876# w_440_52361# a_88610_29164# a_68522_49979# a_746_17272# a_746_70119#
++ w_68524_40917# w_22268_58277# w_22268_69721# a_78026_67326# a_66210_29164# a_88610_21862#
++ w_88612_16876# w_440_33196# a_746_52759# w_22268_52361# a_746_9626# a_22266_44253#
++ w_45340_58277# a_43922_29164# w_80767_58318# w_45340_69721# a_66210_21862# a_746_58673#
+X0 w_78028_67958# a_746_9626# w_78028_67958# w_78028_67958# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=12
+X1 w_88612_16876# a_746_9626# w_88612_16876# w_88612_16876# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X2 w_68524_40917# a_746_9626# w_68524_40917# w_68524_40917# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X3 a_746_9626# w_45340_40917# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X4 a_746_9626# w_440_16876# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X5 a_746_9626# w_78028_67958# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=13
+X6 w_90348_50598# a_746_9626# w_90348_50598# w_90348_50598# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X7 w_45340_69721# a_746_9626# w_45340_69721# w_45340_69721# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X8 a_746_9626# w_43924_9228# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X9 w_68524_58277# a_746_9626# w_68524_58277# w_68524_58277# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X10 w_80767_50598# a_746_9626# w_80767_50598# w_80767_50598# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X11 a_746_9626# w_88612_33196# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=3
+X12 a_746_9626# w_66212_33196# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X13 a_746_9626# w_22268_58277# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X14 a_746_9626# w_45340_69721# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X15 a_746_9626# w_45340_52361# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X16 w_88612_33196# a_746_9626# w_88612_33196# w_88612_33196# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X17 a_746_9626# w_80767_50598# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X18 a_746_9626# w_22268_40917# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X19 w_68524_69721# a_746_9626# w_68524_69721# w_68524_69721# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X20 w_66212_9228# a_746_9626# w_66212_9228# w_66212_9228# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X21 a_746_9626# w_68524_58277# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X22 w_88612_9228# a_746_9626# w_88612_9228# w_88612_9228# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X23 a_746_9626# w_43924_16876# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X24 w_45340_52361# a_746_9626# w_45340_52361# w_45340_52361# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X25 a_746_9626# w_90348_58318# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X26 a_746_9626# w_68524_40917# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X27 a_746_9626# w_22268_52361# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X28 a_746_9626# w_22268_69721# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X29 a_746_9626# w_440_58277# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X30 a_746_9626# w_21524_9228# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X31 a_746_9626# w_90348_40846# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X32 a_746_9626# w_43924_33196# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X33 a_746_9626# w_88612_16876# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=3
+X34 a_746_9626# w_68524_69721# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X35 a_746_9626# w_21524_16876# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X36 a_746_9626# w_68524_52361# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X37 w_22268_40917# a_746_9626# w_22268_40917# w_22268_40917# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X38 w_440_40917# a_746_9626# w_440_40917# w_440_40917# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X39 a_746_9626# w_21524_33196# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X40 w_90348_40846# a_746_9626# w_90348_40846# w_90348_40846# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X41 a_746_9626# w_440_69721# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X42 a_746_9626# w_66212_16876# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X43 w_80767_40846# a_746_9626# w_80767_40846# w_80767_40846# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X44 w_68524_52361# a_746_9626# w_68524_52361# w_68524_52361# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X45 w_21524_9228# a_746_9626# w_21524_9228# w_21524_9228# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X46 a_746_9626# w_80767_58318# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X47 a_746_9626# w_45340_58277# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X48 a_746_9626# w_80767_40846# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X49 w_22268_58277# a_746_9626# w_22268_58277# w_22268_58277# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X50 w_440_58277# a_746_9626# w_440_58277# w_440_58277# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X51 w_43924_16876# a_746_9626# w_43924_16876# w_43924_16876# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X52 w_43924_9228# a_746_9626# w_43924_9228# w_43924_9228# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X53 w_22268_69721# a_746_9626# w_22268_69721# w_22268_69721# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X54 w_440_69721# a_746_9626# w_440_69721# w_440_69721# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X55 a_746_9626# w_440_9228# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X56 a_746_9626# w_440_33196# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X57 w_43924_33196# a_746_9626# w_43924_33196# w_43924_33196# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X58 w_21524_16876# a_746_9626# w_21524_16876# w_21524_16876# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X59 w_90348_58318# a_746_9626# w_90348_58318# w_90348_58318# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X60 w_80767_58318# a_746_9626# w_80767_58318# w_80767_58318# pfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u M=2
+X61 w_66212_16876# a_746_9626# w_66212_16876# w_66212_16876# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X62 a_746_9626# w_88612_9228# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=3
+X63 w_45340_40917# a_746_9626# w_45340_40917# w_45340_40917# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X64 w_440_16876# a_746_9626# w_440_16876# w_440_16876# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X65 w_440_9228# a_746_9626# w_440_9228# w_440_9228# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X66 w_21524_33196# a_746_9626# w_21524_33196# w_21524_33196# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X67 a_746_9626# w_440_40917# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X68 w_66212_33196# a_746_9626# w_66212_33196# w_66212_33196# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+X69 w_22268_52361# a_746_9626# w_22268_52361# w_22268_52361# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X70 w_440_52361# a_746_9626# w_440_52361# w_440_52361# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X71 w_440_33196# a_746_9626# w_440_33196# w_440_33196# pfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u
+X72 a_746_9626# w_440_52361# a_746_9626# a_746_9626# nfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u
+X73 w_45340_58277# a_746_9626# w_45340_58277# w_45340_58277# pfet_06v0 ad=4.29p pd=20.38u as=0 ps=0 w=9.75u l=2u M=2
+X74 a_746_9626# w_90348_50598# a_746_9626# a_746_9626# nfet_06v0 ad=0.44p pd=2.88u as=0 ps=0 w=1u l=2u
+X75 a_746_9626# w_66212_9228# a_746_9626# a_746_9626# nfet_06v0 ad=7.92p pd=36.88u as=0 ps=0 w=18u l=2u M=2
+.ends
+
+.subckt ESD_CDM PAD CORE VSS VDD
+D0 PAD VDD diode_pd2nw_06v0 pj=40u area=99.99999p
+D1 PAD VDD diode_pd2nw_06v0 pj=40u area=99.99999p
+D2 VSS PAD diode_nd2ps_06v0 pj=40u area=99.99999p
+D3 VSS PAD diode_nd2ps_06v0 pj=40u area=99.99999p
+D4 VSS PAD diode_nd2ps_06v0 pj=40u area=99.99999p
+D5 PAD VDD diode_pd2nw_06v0 pj=40u area=99.99999p
+D6 PAD VDD diode_pd2nw_06v0 pj=40u area=99.99999p
+X0 PAD CORE VDD ppolyf_u r_width=16u r_length=4u
+D7 VSS PAD diode_nd2ps_06v0 pj=40u area=99.99999p
+.ends
+
+.subckt B26_A S1N S1P S2N S2P S3N S3P S4N S4P VDD VSS X XN_CS XN_IE XN_IN XN_OE XN_OUT
++ XN_PD XN_PDRV0 XN_PDRV1 XN_PU XN_SL XP_CS XP_IE XP_IN XP_OE XP_OUT XP_PD XP_PDRV0
++ XP_PDRV1 XP_PU XP_SL Y YN_CS YN_IE YN_IN YN_OE YN_OUT YN_PD YN_PDRV0 YN_PDRV1 YN_PU
++ YN_SL YP_CS YP_IE YP_IN YP_OE YP_OUT YP_PD YP_PDRV0 YP_PDRV1 YP_PU YP_SL Z ZN_CS
++ ZN_IE ZN_IN ZN_OE ZN_OUT ZN_PD ZN_PDRV0 ZN_PDRV1 ZN_PU ZN_SL ZP_CS ZP_IE ZP_IN ZP_OE
++ ZP_OUT ZP_PD ZP_PDRV0 ZP_PDRV1 ZP_PU ZP_SL
+XGRADIENT_NAV2_V3_0 ESD_CDM_10/CORE ESD_CDM_9/CORE ESD_CDM_8/CORE ESD_CDM_7/CORE ESD_CDM_6/CORE
++ ESD_CDM_5/CORE ESD_CDM_4/CORE ESD_CDM_3/CORE ESD_CDM_2/CORE XN_OUT XP_OUT ESD_CDM_1/CORE
++ YN_OUT YP_OUT ESD_CDM_0/CORE ZN_OUT ZP_OUT a_77718_149700# a_56506_149700# a_56506_153250#
++ a_56506_129282# a_77718_153250# a_68354_166901# a_45690_187801# a_78794_153250#
++ a_105650_142842# a_33990_184261# a_45282_166901# a_33030_153250# a_91946_170441#
++ a_56702_170441# a_83250_137640# a_115894_175564# a_82666_149700# a_80246_166901#
++ a_68354_179105# a_37978_153750# a_45690_174565# a_91538_196465# a_33630_170441#
++ a_105066_153750# a_33990_179105# a_100118_153250# a_56702_174565# a_79886_191925#
++ a_112814_182930# a_78794_149700# a_112814_175564# a_34106_153250# a_100118_149700#
++ a_101194_153250# a_38562_142842# a_45282_184261# a_68762_187801# a_38562_137640#
++ GRADIENT_NAV2_V3_0/DECODER_3/Z a_57062_184261# a_91538_166901# a_45690_191925# a_33630_187801#
++ a_103574_192924# a_105650_137640# a_105066_149700# a_33990_196465# a_45282_179105#
++ a_33030_149700# a_79886_170441# a_82666_129782# a_33630_174565# a_77718_129282#
++ a_101194_149700# a_78794_129282# a_60962_142842# a_60962_161608# a_33030_129282#
++ a_68354_184261# GRADIENT_NAV2_V3_0/DECODER_1/Z a_91946_187801# a_115894_182930#
++ a_60962_137640# a_37978_149700# a_80246_184261# a_45282_196465# a_91946_174565#
++ a_56702_187801# a_68762_191925# a_83250_161608# a_37978_129782# a_80246_179105#
++ a_57062_196465# a_33630_191925# a_105066_129782# a_55430_149700# GRADIENT_NAV2_V3_0/DECODER_0/Z
++ a_34106_149700# a_112814_165458# a_100118_129282# a_34106_129282# a_100494_192924#
++ GRADIENT_NAV2_V3_0/DECODER_2/Z a_55430_153250# a_68762_170441# a_101194_129282#
++ a_83250_142842# a_38562_161608# a_57062_166901# a_91538_184261# a_45690_170441#
++ a_115894_165458# a_105650_161608# a_60378_149700# a_55430_129282# a_33990_166901#
++ a_91538_179105# a_60378_153750# a_68762_174565# a_68354_196465# a_79886_187801#
++ a_91946_191925# a_60378_129782# a_57062_179105# a_80246_196465# a_79886_174565#
++ ZP_OE a_56702_191925# a_82666_153750# ZP_SL GRADIENT_NAV2_V3
+XGRADIENT_NAV2_V3_DECAP_0 ZP_SL ZP_OE ZP_OE ZP_OE ZP_OE ZP_OE ZP_SL ZP_SL ZP_SL ZP_OE
++ ZP_OE ZP_OE ZP_SL ZP_OE ZP_OE ZP_SL ZP_SL ZP_OE ZP_OE ZP_OE ZP_SL ZP_OE ZP_OE ZP_OE
++ ZP_SL ZP_OE ZP_SL ZP_SL ZP_OE ZP_OE ZP_SL ZP_SL ZP_SL ZP_OE ZP_OE ZP_OE ZP_SL ZP_SL
++ ZP_SL ZP_SL ZP_SL ZP_SL ZP_SL ZP_OE ZP_SL ZP_OE ZP_SL ZP_SL ZP_SL ZP_OE ZP_OE ZP_OE
++ ZP_OE ZP_OE ZP_SL ZP_SL ZP_SL ZP_SL ZP_OE ZP_OE ZP_OE ZP_SL ZP_SL ZP_SL ZP_OE ZP_OE
++ ZP_SL ZP_OE ZP_SL ZP_SL ZP_OE ZP_SL ZP_OE ZP_OE ZP_SL ZP_SL GRADIENT_NAV2_V3_DECAP
+XESD_CDM_0 Z ESD_CDM_0/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_10 S1N ESD_CDM_10/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_1 Y ESD_CDM_1/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_2 X ESD_CDM_2/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_3 S4P ESD_CDM_3/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_4 S4N ESD_CDM_4/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_5 S3P ESD_CDM_5/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_6 S3N ESD_CDM_6/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_7 S2P ESD_CDM_7/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_9 S1P ESD_CDM_9/CORE ZP_SL ZP_OE ESD_CDM
+XESD_CDM_8 S2N ESD_CDM_8/CORE ZP_SL ZP_OE ESD_CDM
+R0 ZP_SL XP_PD 0.000000
+R1 ZP_SL YN_SL 0.000000
+R2 ZP_SL ZN_PDRV0 0.000000
+R3 ZP_SL XP_IE 0.000000
+R4 ZP_SL YN_PU 0.000000
+R5 ZP_SL ZN_PD 0.000000
+R6 ZP_SL XP_CS 0.000000
+R7 ZP_SL YN_PDRV1 0.000000
+R8 ZP_SL ZN_IE 0.000000
+R9 ZP_SL ZP_PU 0.000000
+R10 ZP_SL XN_SL 0.000000
+R11 ZP_SL YN_PDRV0 0.000000
+R12 ZP_SL ZN_CS 0.000000
+R13 ZP_SL ZP_PDRV1 0.000000
+R14 ZP_SL XN_PU 0.000000
+R15 ZP_SL YN_PD 0.000000
+R16 ZP_SL YP_SL 0.000000
+R17 ZP_SL ZP_PDRV0 0.000000
+R18 ZP_SL YN_IE 0.000000
+R19 ZP_SL YP_PDRV1 0.000000
+R20 ZP_SL YP_PU 0.000000
+R21 ZP_SL ZP_IE 0.000000
+R22 ZP_SL ZP_PD 0.000000
+R23 ZP_SL ZP_CS 0.000000
+R24 ZP_OE XN_OE 0.000000
+R25 ZP_OE VDD 0.000000
+R26 ZP_SL XN_PDRV1 0.000000
+R27 ZP_SL XN_PDRV0 0.000000
+R28 ZP_SL XN_PD 0.000000
+R29 ZP_SL XN_IE 0.000000
+R30 ZP_SL XN_CS 0.000000
+R31 ZP_SL VSS 0.000000
+R32 ZP_OE YP_OE 0.000000
+R33 ZP_OE ZN_OE 0.000000
+R34 ZP_OE YN_OE 0.000000
+R35 ZP_OE XP_OE 0.000000
+R36 ZP_SL YN_CS 0.000000
+R37 ZP_SL XP_PU 0.000000
+R38 ZP_SL XP_SL 0.000000
+R39 ZP_SL YP_PD 0.000000
+R40 ZP_SL YP_PDRV0 0.000000
+R41 ZP_SL ZN_SL 0.000000
+R42 ZP_SL XP_PDRV1 0.000000
+R43 ZP_SL YP_IE 0.000000
+R44 ZP_SL ZN_PU 0.000000
+R45 ZP_SL XP_PDRV0 0.000000
+R46 ZP_SL YP_CS 0.000000
+R47 ZP_SL ZN_PDRV1 0.000000
+.ends
+
