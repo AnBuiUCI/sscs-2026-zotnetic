@@ -1,0 +1,605 @@
+
+Circuit 1 cell pfet_06v0 and Circuit 2 cell pfet_06v0 are black boxes.
+
+Subcircuit pins:
+Circuit 1: pfet_06v0                       |Circuit 2: pfet_06v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_06v0 and pfet_06v0 are equivalent.
+
+Circuit 1 cell nfet_06v0 and Circuit 2 cell nfet_06v0 are black boxes.
+
+Subcircuit pins:
+Circuit 1: nfet_06v0                       |Circuit 2: nfet_06v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_06v0 and nfet_06v0 are equivalent.
+
+Circuit 1 cell cap_mim_2f0_m4m5_noshield and Circuit 2 cell cap_mim_2f0fF are black boxes.
+
+Subcircuit pins:
+Circuit 1: cap_mim_2f0_m4m5_noshield       |Circuit 2: cap_mim_2f0fF                   
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cap_mim_2f0_m4m5_noshield and cap_mim_2f0fF are equivalent.
+
+Circuit 1 cell ppolyf_u_1k and Circuit 2 cell ppolyf_u_1k are black boxes.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u_1k                     |Circuit 2: ppolyf_u_1k                     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u_1k and ppolyf_u_1k are equivalent.
+
+Circuit 1 cell nfet_05v0 and Circuit 2 cell nfet_05v0 are black boxes.
+
+Subcircuit pins:
+Circuit 1: nfet_05v0                       |Circuit 2: nfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes nfet_05v0 and nfet_05v0 are equivalent.
+
+Circuit 1 cell pfet_05v0 and Circuit 2 cell pfet_05v0 are black boxes.
+
+Subcircuit pins:
+Circuit 1: pfet_05v0                       |Circuit 2: pfet_05v0                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pfet_05v0 and pfet_05v0 are equivalent.
+Flattening unmatched subcell Unnamed_3681 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3724 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3697 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3672 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3715 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3708 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3393 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3466 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3663 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3489 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3706 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3729 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3711 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3457 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3691 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3704 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3734 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3727 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3702 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3732 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3682 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3510 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3725 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3700 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3698 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3730 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3680 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3593 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3716 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3709 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3671 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3467 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3707 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3442 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3582 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3545 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3705 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3735 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3728 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3710 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3419 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3690 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3703 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3733 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3726 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3639 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3701 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3699 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3564 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell Unnamed_3731 in circuit COMP (0)(1 instance)
+Flattening unmatched subcell bias in circuit COMP (1)(1 instance)
+Flattening unmatched subcell sub_diff in circuit COMP (1)(1 instance)
+
+Subcircuit summary:
+Circuit 1: COMP                            |Circuit 2: COMP                            
+-------------------------------------------|-------------------------------------------
+pfet_06v0 (37->25)                         |pfet_06v0 (37->25)                         
+nfet_06v0 (37->25)                         |nfet_06v0 (37->25)                         
+cap_mim_2f0_m4m5_noshield (2)              |cap_mim_2f0fF (2)                          
+Number of devices: 52                      |Number of devices: 52                      
+Number of nets: 37                         |Number of nets: 37                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 6 symmetries.
+
+Subcircuit pins:
+Circuit 1: COMP                            |Circuit 2: COMP                            
+-------------------------------------------|-------------------------------------------
+a_16302_3944#                              |(no pin, node is sub_diff:2/net14)         
+a_16710_404#                               |(no pin, node is sub_diff:2/net18)         
+OUT                                        |OUT                                        
+a_5010_3944#                               |(no pin, node is sub_diff:2/net7)          
+a_4650_404#                                |(no pin, node is sub_diff:2/net8)          
+INN                                        |INN                                        
+INP                                        |INP                                        
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for COMP and COMP altered to match.
+Device classes COMP and COMP are equivalent.
+Flattening unmatched subcell Unnamed_1006 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_983 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1004 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_999 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1002 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_997 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1000 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_995 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_993 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_991 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1007 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1005 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_998 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1003 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_1001 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_996 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_994 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell Unnamed_992 in circuit DECODER (0)(1 instance)
+Flattening unmatched subcell yGates in circuit DECODER (1)(1 instance)
+Flattening unmatched subcell invertor in circuit DECODER (1)(1 instance)
+Flattening unmatched subcell andGate in circuit DECODER (1)(1 instance)
+Flattening unmatched subcell Z in circuit DECODER (1)(1 instance)
+Flattening unmatched subcell xGates in circuit DECODER (1)(1 instance)
+Flattening unmatched subcell andGate in circuit DECODER (1)(1 instance)
+
+Subcircuit summary:
+Circuit 1: DECODER                         |Circuit 2: DECODER                         
+-------------------------------------------|-------------------------------------------
+nfet_06v0 (9)                              |nfet_06v0 (9)                              
+pfet_06v0 (9)                              |pfet_06v0 (9)                              
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: DECODER                         |Circuit 2: DECODER                         
+-------------------------------------------|-------------------------------------------
+Z                                          |Z                                          
+a_2186_1816#                               |(no pin, node is yGates:2/andGate:3/net1)  
+a_5266_1816#                               |(no pin, node is xGates:3/andGate:2/net1)  
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+X                                          |X                                          
+YZ                                         |YZ                                         
+XY                                         |XY                                         
+XZ                                         |XZ                                         
+---------------------------------------------------------------------------------------
+Cell pin lists for DECODER and DECODER altered to match.
+Device classes DECODER and DECODER are equivalent.
+
+Circuit 1 cell ppolyf_u and Circuit 2 cell ppolyf_u are black boxes.
+
+Subcircuit pins:
+Circuit 1: ppolyf_u                        |Circuit 2: ppolyf_u                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ppolyf_u and ppolyf_u are equivalent.
+Flattening unmatched subcell WEIGHT_COMP in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_589 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_836 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_829 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_859 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_857 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_825 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_720 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_848 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_860 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_656 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_816 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_839 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_807 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_837 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_613 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_680 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_858 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_840 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_524 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_861 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_824 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_817 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_815 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_678 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell Unnamed_838 in circuit GRADIENT_NAV2_V3 (0)(3 instances)
+Flattening unmatched subcell OPAM_LIN_flat in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3532 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3612 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3562 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3592 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3605 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3500 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3498 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3578 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3582$1 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3610 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3564$1 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3523 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3590 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3603 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3553 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3583 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3546 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3576 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3521 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3601 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3599 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3581 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3507 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3574 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3542 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3615 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3565 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3540 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3613 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3563 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell XRFB_serp in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3593$1 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3606 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3501 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3499 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3579 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3611 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3524 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3604 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3591 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3554 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3584 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3547 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3577 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3522 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3602 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3575 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3600 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3513 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3580 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3573 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3616 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3541 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3614 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell WEIGHT in circuit GRADIENT_NAV2_V3 (1)(3 instances)
+Flattening unmatched subcell COMP_OUT in circuit GRADIENT_NAV2_V3 (1)(3 instances)
+Flattening unmatched subcell INV_1 in circuit GRADIENT_NAV2_V3 (1)(9 instances)
+Flattening unmatched subcell GRADIENT2 in circuit GRADIENT_NAV2_V3 (1)(4 instances)
+Flattening unmatched subcell OPAM_LIN in circuit GRADIENT_NAV2_V3 (1)(12 instances)
+Flattening unmatched subcell bias in circuit GRADIENT_NAV2_V3 (1)(12 instances)
+Flattening unmatched subcell sub_diff_2_LIN in circuit GRADIENT_NAV2_V3 (1)(12 instances)
+
+Class GRADIENT_NAV2_V3 (0):  Merged 36 parallel devices.
+Class GRADIENT_NAV2_V3 (0):  Merged 48 series devices.
+Subcircuit summary:
+Circuit 1: GRADIENT_NAV2_V3                |Circuit 2: GRADIENT_NAV2_V3                
+-------------------------------------------|-------------------------------------------
+COMP (12)                                  |COMP (12)                                  
+nfet_06v0 (369->351)                       |nfet_06v0 (369->351)                       
+pfet_06v0 (357->306)                       |pfet_06v0 (357->306)                       
+nfet_05v0 (9)                              |nfet_05v0 (9)                              
+pfet_05v0 (9)                              |pfet_05v0 (9)                              
+ppolyf_u_1k (60->12)                       |ppolyf_u_1k (12)                           
+cap_mim_2f0_m4m5_noshield (24)             |cap_mim_2f0fF (24)                         
+DECODER (4)                                |DECODER (4)                                
+Number of devices: 727                     |Number of devices: 727                     
+Number of nets: 531                        |Number of nets: 531                        
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 72 symmetries.
+
+Subcircuit pins:
+Circuit 1: GRADIENT_NAV2_V3                |Circuit 2: GRADIENT_NAV2_V3                
+-------------------------------------------|-------------------------------------------
+a_6038_5298#                               |(no pin, node is GRADIENT2:1/OPAM_LIN:1/su 
+a_73126_5298#                              |(no pin, node is GRADIENT2:2/OPAM_LIN:1/su 
+a_50726_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:1/su 
+a_28438_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:1/su 
+a_50726_5298#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:8/su 
+a_28438_25716#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:8/su 
+a_6038_29266#                              |(no pin, node is GRADIENT2:3/OPAM_LIN:8/su 
+a_73126_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:8/su 
+a_6038_25716#                              |(no pin, node is GRADIENT2:2/OPAM_LIN:2/su 
+a_28438_5298#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:2/su 
+a_73126_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:2/su 
+a_50726_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:2/su 
+a_11570_13656#                             |(no pin, node is GRADIENT2:1/OPAM_LIN:1/su 
+a_78658_13656#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:1/su 
+a_56258_18858#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:1/su 
+a_33970_37624#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:1/su 
+a_78658_37624#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:8/su 
+a_56258_13656#                             |(no pin, node is GRADIENT2:1/OPAM_LIN:8/su 
+a_33970_18858#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:8/su 
+a_11570_37624#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:8/su 
+a_33970_13656#                             |(no pin, node is GRADIENT2:1/OPAM_LIN:2/su 
+a_78658_18858#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:2/su 
+a_56258_37624#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:2/su 
+a_11570_18858#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:2/su 
+a_10986_5798#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:1/su 
+a_78074_5798#                              |(no pin, node is GRADIENT2:2/OPAM_LIN:1/su 
+a_55674_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:1/su 
+a_33386_29766#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:1/su 
+a_78074_29766#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:8/su 
+a_55674_5798#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:8/su 
+a_33386_25716#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:8/su 
+a_10986_29766#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:8/su 
+a_33386_5798#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:2/su 
+a_78074_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:2/su 
+a_55674_29766#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:2/su 
+a_10986_25716#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:2/su 
+S3N                                        |S3N                                        
+S4N                                        |S4N                                        
+S1N                                        |S1N                                        
+S2N                                        |S2N                                        
+S1P                                        |S1P                                        
+S2P                                        |S2P                                        
+S3P                                        |S3P                                        
+S4P                                        |S4P                                        
+YN                                         |YN                                         
+ZN                                         |ZN                                         
+XN                                         |XN                                         
+a_7114_5298#                               |(no pin, node is GRADIENT2:1/OPAM_LIN:1/su 
+a_74202_5298#                              |(no pin, node is GRADIENT2:2/OPAM_LIN:1/su 
+a_51802_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:1/su 
+a_29514_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:1/su 
+a_74202_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:8/su 
+a_51802_5298#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:8/su 
+a_29514_25716#                             |(no pin, node is GRADIENT2:2/OPAM_LIN:8/su 
+a_7114_29266#                              |(no pin, node is GRADIENT2:3/OPAM_LIN:8/su 
+a_29514_5298#                              |(no pin, node is GRADIENT2:1/OPAM_LIN:2/su 
+a_74202_25716#                             |(no pin, node is GRADIENT2:3/OPAM_LIN:2/su 
+a_51802_29266#                             |(no pin, node is GRADIENT2:4/OPAM_LIN:2/su 
+a_7114_25716#                              |(no pin, node is GRADIENT2:2/OPAM_LIN:2/su 
+Y                                          |Y                                          
+Z                                          |Z                                          
+X                                          |X                                          
+DECODER_1/Z                                |(no pin, node is Z1)                       
+DECODER_2/Z                                |(no pin, node is Z2)                       
+DECODER_0/Z                                |(no pin, node is Z3)                       
+DECODER_3/Z                                |(no pin, node is Z4)                       
+XP                                         |XP                                         
+YP                                         |YP                                         
+ZP                                         |ZP                                         
+a_18698_67941#                             |(no pin, node is GRADIENT2:4/dummy_18)     
+a_18698_46457#                             |(no pin, node is GRADIENT2:1/dummy_18)     
+a_18698_50581#                             |(no pin, node is GRADIENT2:2/dummy_18)     
+a_18698_63817#                             |(no pin, node is GRADIENT2:3/dummy_18)     
+a_64954_50581#                             |(no pin, node is GRADIENT2:2/dummy_26)     
+a_64954_46457#                             |(no pin, node is GRADIENT2:1/dummy_26)     
+a_64954_63817#                             |(no pin, node is GRADIENT2:3/dummy_26)     
+a_64954_67941#                             |(no pin, node is GRADIENT2:4/dummy_26)     
+a_41770_50581#                             |(no pin, node is GRADIENT2:2/dummy_22)     
+a_41770_46457#                             |(no pin, node is GRADIENT2:1/dummy_22)     
+a_41770_63817#                             |(no pin, node is GRADIENT2:3/dummy_22)     
+a_41770_67941#                             |(no pin, node is GRADIENT2:4/dummy_22)     
+a_6998_72481#                              |(no pin, node is GRADIENT2:4/dummy_19)     
+a_6998_42917#                              |(no pin, node is GRADIENT2:1/dummy_19)     
+a_6998_55121#                              |(no pin, node is GRADIENT2:2/dummy_19)     
+a_6998_60277#                              |(no pin, node is GRADIENT2:3/dummy_19)     
+a_53254_55121#                             |(no pin, node is GRADIENT2:2/dummy_27)     
+a_53254_42917#                             |(no pin, node is GRADIENT2:1/dummy_27)     
+a_53254_60277#                             |(no pin, node is GRADIENT2:3/dummy_27)     
+a_53254_72481#                             |(no pin, node is GRADIENT2:4/dummy_27)     
+a_30070_55121#                             |(no pin, node is GRADIENT2:2/dummy_23)     
+a_30070_42917#                             |(no pin, node is GRADIENT2:1/dummy_23)     
+a_30070_60277#                             |(no pin, node is GRADIENT2:3/dummy_23)     
+a_30070_72481#                             |(no pin, node is GRADIENT2:4/dummy_23)     
+a_6638_67941#                              |(no pin, node is GRADIENT2:4/dummy_20)     
+a_6638_46457#                              |(no pin, node is GRADIENT2:1/dummy_20)     
+a_6638_50581#                              |(no pin, node is GRADIENT2:2/dummy_20)     
+a_6638_63817#                              |(no pin, node is GRADIENT2:3/dummy_20)     
+a_52894_50581#                             |(no pin, node is GRADIENT2:2/dummy_28)     
+a_52894_46457#                             |(no pin, node is GRADIENT2:1/dummy_28)     
+a_52894_63817#                             |(no pin, node is GRADIENT2:3/dummy_28)     
+a_52894_67941#                             |(no pin, node is GRADIENT2:4/dummy_28)     
+a_29710_50581#                             |(no pin, node is GRADIENT2:2/dummy_24)     
+a_29710_46457#                             |(no pin, node is GRADIENT2:1/dummy_24)     
+a_29710_63817#                             |(no pin, node is GRADIENT2:3/dummy_24)     
+a_29710_67941#                             |(no pin, node is GRADIENT2:4/dummy_24)     
+a_18290_72481#                             |(no pin, node is GRADIENT2:4/dummy_21)     
+a_18290_42917#                             |(no pin, node is GRADIENT2:1/dummy_21)     
+a_18290_55121#                             |(no pin, node is GRADIENT2:2/dummy_21)     
+a_18290_60277#                             |(no pin, node is GRADIENT2:3/dummy_21)     
+a_64546_55121#                             |(no pin, node is GRADIENT2:2/dummy_29)     
+a_64546_42917#                             |(no pin, node is GRADIENT2:1/dummy_29)     
+a_64546_60277#                             |(no pin, node is GRADIENT2:3/dummy_29)     
+a_64546_72481#                             |(no pin, node is GRADIENT2:4/dummy_29)     
+a_41362_55121#                             |(no pin, node is GRADIENT2:2/dummy_25)     
+a_41362_42917#                             |(no pin, node is GRADIENT2:1/dummy_25)     
+a_41362_60277#                             |(no pin, node is GRADIENT2:3/dummy_25)     
+a_41362_72481#                             |(no pin, node is GRADIENT2:4/dummy_25)     
+a_88902_41474#                             |(no pin, node is GRADIENT2:1/dummy_30)     
+a_88902_51580#                             |(no pin, node is GRADIENT2:2/dummy_30)     
+a_88902_58946#                             |(no pin, node is GRADIENT2:3/dummy_30)     
+a_76582_68940#                             |(no pin, node is GRADIENT2:4/dummy_30)     
+a_85822_41474#                             |(no pin, node is GRADIENT2:1/dummy_31)     
+a_85822_51580#                             |(no pin, node is GRADIENT2:2/dummy_31)     
+a_85822_58946#                             |(no pin, node is GRADIENT2:3/dummy_31)     
+a_73502_68940#                             |(no pin, node is GRADIENT2:4/dummy_31)     
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for GRADIENT_NAV2_V3 and GRADIENT_NAV2_V3 altered to match.
+Device classes GRADIENT_NAV2_V3 and GRADIENT_NAV2_V3 are equivalent.
+
+Class ESD_CDM (0):  Merged 6 parallel devices.
+Class ESD_CDM (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: ESD_CDM                         |Circuit 2: ESD_CDM                         
+-------------------------------------------|-------------------------------------------
+diode_pd2nw_06v0 (4->1)                    |diode_pd2nw_06v0 (4->1)                    
+diode_nd2ps_06v0 (4->1)                    |diode_nd2ps_06v0 (4->1)                    
+ppolyf_u (1)                               |ppolyf_u (1)                               
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: ESD_CDM                         |Circuit 2: ESD_CDM                         
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+CORE                                       |CORE                                       
+VDD                                        |VDD                                        
+PAD                                        |PAD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ESD_CDM and ESD_CDM are equivalent.
+Flattening unmatched subcell GRADIENT_NAV2_V3_DECAP in circuit B26_A (0)(1 instance)
+
+Cell B26_A (0) disconnected node: XN_IN
+Cell B26_A (0) disconnected node: XP_IN
+Cell B26_A (0) disconnected node: YN_IN
+Cell B26_A (0) disconnected node: YP_IN
+Cell B26_A (0) disconnected node: ZN_IN
+Cell B26_A (0) disconnected node: ZP_IN
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Removing zero-valued device r from cell B26_A (0) makes a better match
+Making another compare attempt.
+
+Cell B26_A (0) disconnected node: XN_IN
+Cell B26_A (0) disconnected node: XP_IN
+Cell B26_A (0) disconnected node: YN_IN
+Cell B26_A (0) disconnected node: YP_IN
+Cell B26_A (0) disconnected node: ZN_IN
+Cell B26_A (0) disconnected node: ZP_IN
+Class B26_A (0):  Merged 74 parallel devices.
+Class B26_A (1):  Merged 154 parallel devices.
+Cell B26_A (0) disconnected node: XN_IN
+Cell B26_A (0) disconnected node: XP_IN
+Cell B26_A (0) disconnected node: YN_IN
+Cell B26_A (0) disconnected node: YP_IN
+Cell B26_A (0) disconnected node: ZN_IN
+Cell B26_A (0) disconnected node: ZP_IN
+Subcircuit summary:
+Circuit 1: B26_A                           |Circuit 2: B26_A                           
+-------------------------------------------|-------------------------------------------
+GRADIENT_NAV2_V3 (1)                       |GRADIENT_NAV2_V3 (1)                       
+pfet_06v0 (76->1)                          |pfet_06v0 (76->1)                          
+nfet_06v0 (80->1)                          |nfet_06v0 (80->1)                          
+ESD_CDM (11)                               |ESD_CDM (11)                               
+Number of devices: 14                      |Number of devices: 14                      
+Number of nets: 138                        |Number of nets: 138                        
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: B26_A                           |Circuit 2: B26_A                           
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+XP_OUT                                     |XP_OUT                                     
+XN_OUT                                     |XN_OUT                                     
+YP_OUT                                     |YP_OUT                                     
+YN_OUT                                     |YN_OUT                                     
+ZP_OUT                                     |ZP_OUT                                     
+ZN_OUT                                     |ZN_OUT                                     
+S2N                                        |S2N                                        
+S1P                                        |S1P                                        
+S2P                                        |S2P                                        
+S3N                                        |S3N                                        
+S3P                                        |S3P                                        
+S4N                                        |S4N                                        
+S4P                                        |S4P                                        
+X                                          |X                                          
+Y                                          |Y                                          
+S1N                                        |S1N                                        
+Z                                          |Z                                          
+XN_IN                                      |(no matching pin)                          
+XP_IN                                      |(no matching pin)                          
+YN_IN                                      |(no matching pin)                          
+YP_IN                                      |(no matching pin)                          
+ZN_IN                                      |(no matching pin)                          
+ZP_IN                                      |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes B26_A and B26_A are equivalent.
+
+Final result: Circuits match uniquely.
+.

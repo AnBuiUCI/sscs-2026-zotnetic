@@ -269,8 +269,15 @@ def _mim_models(path: Path) -> list[str]:
     return sorted(set(re.findall(r"\bcap_mim\w*", path.read_text())))
 
 
-def setup_with_cap_permute(work: Path, layout: Path, ref: Path) -> Path:
+def setup_with_cap_permute(work: Path, layout: Path, ref: Path,
+                           permute_mim: bool = True) -> Path:
     """The PDK setup plus the two MIM terminals declared permutable.
+
+    `permute_mim=False` leaves them FIXED: a MIM has a top and a bottom plate,
+    and permuting them hid exactly that (sscs-chipathon-2026#58, 2026-12-04:
+    in COMP and OPAM_LIN one MIM of each pair was the other way round, and
+    every LVS here said "match"). The deliverable's LVS (lvs_jerarquico.py,
+    lvs_crudo.py) runs with False; True is kept only for the old flat flow.
 
     The two MIMs in COMP and OPAM are identical and share a terminal on `OUT`:
     topologically they are interchangeable but for the order of their two pins,
@@ -310,10 +317,11 @@ does, and it reports `Netlists match` on these very netlists.
             if lleva_pelada or (hoja_poly(ref) or "1k") != "ppolyf_u_1k"
             else SETUP)
     lines = [f"source {base}"]
-    for n, path in ((1, layout), (2, ref)):
-        for model in _mim_models(path):
-            lines.append(f'permute "-circuit{n} {model}" 1 2')
-    dst = work / "setup_con_permute.tcl"
+    if permute_mim:
+        for n, path in ((1, layout), (2, ref)):
+            for model in _mim_models(path):
+                lines.append(f'permute "-circuit{n} {model}" 1 2')
+    dst = work / ("setup_con_permute.tcl" if permute_mim else "setup_sin_permute.tcl")
     dst.write_text("\n".join(lines) + "\n")
     return dst
 

@@ -90,7 +90,7 @@ def main() -> int:
     layout = L.align_ports(layout, ref, TOP, WORK)
     report = INT / "lvs_netgen_B26_A_hier.rpt"
     ok, log = L.compare(layout, ref, TOP, report,
-                        L.setup_with_cap_permute(WORK, layout, ref))
+                        L.setup_with_cap_permute(WORK, layout, ref, permute_mim=False))
     (INT / "lvs_netgen_B26_A_hier.log").write_text(log)
     print(f"  {TOP} (hierarchical) "
           f"{'Circuits match uniquely' if ok else 'DOES NOT MATCH'} -> {report.name}")

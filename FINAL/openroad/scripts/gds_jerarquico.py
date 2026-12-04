@@ -29,6 +29,13 @@ block of B26_A there, so it is a child of B26_A here.
 
 The decap tiles are taken as the difference between the flat V3 with decap and
 the flat V3 without it, so they are exactly what `decap_fill.py` drew.
+
+MIM POLARITY (2026-12-04, #58): `mim_polaridad.py` re-wired the left MIM of
+COMP and of OPAM_LIN_flat in layouts_v2/. The flat references (V3 flat, B26_A
+flat) still carry the old macros, so the XOR is no longer empty -- and must
+differ ONLY where those edits are: per layer, hier XOR flat has to fall inside
+the union of (new macro XOR `<gds>.pre_mim.gds`), placed at every instance of
+the macro. Anything outside that is still an error.
 """
 
 from __future__ import annotations
@@ -149,18 +156,67 @@ def capas(*lys) -> set[tuple[int, int]]:
     return out
 
 
-def igual(ly_a, cell_a, ly_b, cell_b, que: str, ignorar=()) -> bool:
-    """Per layer, merged polygons: A XOR B must be empty."""
-    ok = True
+#: macros edited by mim_polaridad.py: name -> its GDS in layouts_v2 (the
+#: original is next to it as `.pre_mim.gds`)
+MIM_EDITADAS = {
+    "COMP": ROOT.parent / "layouts_v2/COMP/COMP_flat_gf180.gds",
+    "OPAM_LIN_flat": ROOT.parent / "layouts_v2/OPAM_LIN_flat/OPAM_LIN_flat_flat_gf180.gds",
+}
+
+
+def delta_macros(ly: kdb.Layout, top: kdb.Cell) -> dict[tuple[int, int], kdb.Region]:
+    """Per layer: (new XOR pre_mim) of every edited macro, at all its placements."""
+    out: dict[tuple[int, int], kdb.Region] = {}
+    for name, gds in MIM_EDITADAS.items():
+        nuevo, viejo = leer(gds), leer(gds.with_suffix(".pre_mim.gds"))
+        #  Into the coordinates the macro cell has INSIDE `ly`: the DEF reader
+        #  may use another dbu, and normalizar_origen() shifts each macro by its
+        #  LEF ORIGIN. The shift is measured, not assumed: the macro cell in
+        #  `ly` must be the new GDS, scaled and moved -- checked on Metal4.
+        celda = ly.cell(name)
+        mag = nuevo.dbu / ly.dbu
+        m4_gds = region(nuevo, nuevo.top_cell(), (46, 0)).transformed(kdb.ICplxTrans(mag))
+        m4_ly = region(ly, celda, (46, 0))
+        off = m4_ly.bbox().p1 - m4_gds.bbox().p1
+        a_ly = kdb.ICplxTrans(mag, 0, False, off.x, off.y)
+        if not (m4_gds.transformed(kdb.ICplxTrans(1, 0, False, off.x, off.y)) ^ m4_ly).is_empty():
+            sys.exit(f"  {name}: the macro in the layout is not {gds.name} (Metal4 differs)")
+        d = {lay: (region(nuevo, nuevo.top_cell(), lay) ^ region(viejo, viejo.top_cell(), lay)
+                   ).transformed(a_ly)
+             for lay in capas(nuevo, viejo)}
+        d = {k: v for k, v in d.items() if not v.is_empty()}
+        it, n = top.begin_instances_rec(), 0
+        while not it.at_end():
+            if it.inst_cell().name == name:
+                t = it.trans() * it.inst_trans()
+                n += 1
+                for lay, r in d.items():
+                    out.setdefault(lay, kdb.Region()).insert(r.transformed(t))
+            it.next()
+        print(f"  MIM edit of {name}: {n} placements, layers {sorted(d)}")
+    return out
+
+
+def igual(ly_a, cell_a, ly_b, cell_b, que: str, ignorar=(), permitido=None) -> bool:
+    """Per layer, merged polygons: A XOR B must be empty -- or, with
+    `permitido`, contained in it (the known MIM edits)."""
+    ok, dentro = True, 0
     for lay in sorted(capas(ly_a, ly_b)):
         if lay in ignorar:
             continue
         x = region(ly_a, cell_a, lay) ^ region(ly_b, cell_b, lay)
+        if permitido is not None and not x.is_empty():
+            fuera = x - permitido.get(lay, kdb.Region())
+            if fuera.is_empty():
+                dentro += 1
+                continue
+            x = fuera
         if not x.is_empty():
             print(f"  {que}: layer {lay[0]}/{lay[1]} differs, "
                   f"{x.count()} polygons, area {x.area() * ly_a.dbu ** 2:.4f} um2")
             ok = False
-    print(f"  {que}: {'IDENTICAL' if ok else 'DIFFERENT'} geometry")
+    extra = f" (differs only inside the MIM edits on {dentro} layers)" if dentro else ""
+    print(f"  {que}: {'IDENTICAL' if ok else 'DIFFERENT'} geometry{extra}")
     return ok
 
 
@@ -195,7 +251,9 @@ def main() -> int:
     decap = leer(V3_OUT / f"{V3}_decap.gds")    # flat, with decap (what shipped)
     if plano.dbu != ly.dbu or decap.dbu != ly.dbu:
         sys.exit(f"  dbu mismatch {ly.dbu} {plano.dbu} {decap.dbu}")
-    if not igual(ly, top, plano, plano.top_cell(), f"{V3} (no decap) vs flat"):
+    mim = delta_macros(ly, top)
+    if not igual(ly, top, plano, plano.top_cell(), f"{V3} (no decap) vs flat",
+                 permitido=mim):
         return 1
 
     dc = ly.create_cell(f"{V3}_DECAP")
@@ -214,7 +272,8 @@ def main() -> int:
     #  decap_fill.py), not of GRADIENT_NAV2_V3, and a hierarchical LVS pairs
     #  cell with cell. So the tiles go to the top, at V3's own placement.
     ins = top.insert(kdb.CellInstArray(dc.cell_index(), kdb.Trans()))
-    if not igual(ly, top, decap, decap.top_cell(), f"{V3} (decap) vs shipped"):
+    if not igual(ly, top, decap, decap.top_cell(), f"{V3} (decap) vs shipped",
+                 permitido=mim):
         return 1
     top.erase(ins)
     v3_gds = WORK / f"{V3}.gds"
@@ -245,7 +304,8 @@ def main() -> int:
         sys.exit("  more than one top cell")
 
     flat = leer(INT / "B26_A.gds")
-    ok = igual(ly2, t2, flat, flat.top_cell(), "B26_A hier vs flat B26_A.gds")
+    ok = igual(ly2, t2, flat, flat.top_cell(), "B26_A hier vs flat B26_A.gds",
+               permitido=delta_macros(ly2, t2))
     #  The top labels (the pins) must be exactly the ones of the flat deliverable.
     ta, tb = textos(ly2, t2), textos(flat, flat.top_cell())
     if ta != tb:

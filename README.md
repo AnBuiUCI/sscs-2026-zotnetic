@@ -74,9 +74,21 @@ and the six output pins). The analysis scripts next to each bench
 Physical verification of `B26_A_hier.gds`: DRC clean on the GF180MCU KLayout
 sign-off deck (deep mode, with and without connectivity), and LVS clean
 hierarchically (magic extraction with the organizers' options, netgen against
-`B26_A_lvs_hier.spice`: *"Circuits match uniquely"*). Its geometry is checked
-layer by layer to be identical to the flat layout it replaces
-(`FINAL/openroad/scripts/gds_jerarquico.py`).
+`B26_A_lvs_hier.spice`: *"Circuits match uniquely"*, no property errors). Its
+geometry is checked layer by layer against the flat layout it replaces
+(`FINAL/openroad/scripts/gds_jerarquico.py`): identical except for the MIM
+polarity fix below.
+
+**MIM polarity** (issue #58, 4 Dec): the MIM terminals are NOT declared
+permutable in LVS any more. Terminal 1 is the top plate, terminal 2 the
+bottom plate. In both amplifiers (`sub_diff` in COMP, `sub_diff_2_LIN` in
+OPAM_LIN) the two MIMs are the cascode Miller compensation. Their top plate
+goes to the high-impedance `OUT` and their bottom plate, which carries the
+substrate parasitic, to the low-impedance folding node (`net5`/`net6`). One MIM
+of each pair was the other way round. It is fixed in the schematic (C3 of both
+blocks rotated) and in the layout
+(`FINAL/openroad/scripts/mim_polaridad.py`, originals kept as `*.pre_mim.gds`),
+inside areas the chip router had already kept clear.
 
 The final schematic is `FINAL/XSCHEM/B26_A.sch` (core: `FINAL/XSCHEM_v3/GRADIENT_NAV2_V3.sch`).
 Its netlist, exactly as xschem writes it, and the netlist magic extracts from

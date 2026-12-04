@@ -371,7 +371,7 @@ XM43 out net12 vdd vdd pfet_06v0 L=1.0u W=10u nf=1 ad='int((nf+1)/2) * W/nf * 0.
 XM44 out net22 vss vss nfet_06v0 L=1.0u W=5u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=3
 XC2 out net5 cap_mim_2f0fF c_width=20e-6 c_length=10e-6
-XC3 net6 out cap_mim_2f0fF c_width=20e-6 c_length=10e-6
+XC3 out net6 cap_mim_2f0fF c_width=20e-6 c_length=10e-6
 .ends
 .subckt yGates YZ XY VDD output VSS
 x2 VDD net1 XY VSS invertor
@@ -463,8 +463,8 @@ XM43 OUT G_OUT_P VDD VDD pfet_06v0 L=1.0u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf *
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0 m=4
 XM44 OUT net21 VSS VSS nfet_06v0 L=1.0u W=1.0u nf=1 ad='int((nf+1)/2) * W/nf * 0.18u' as='int((nf+2)/2) * W/nf * 0.18u' pd='2*int((nf+1)/2) * (W/nf + 0.18u)'
 + ps='2*int((nf+2)/2) * (W/nf + 0.18u)' nrd='0.18u / W' nrs='0.18u / W' sa=0 sb=0 sd=0
-XC3 net6 OUT cap_mim_2f0fF c_width=8e-6 c_length=25e-6
-XC1 OUT net5 cap_mim_2f0fF c_width=8e-6 c_length=25e-6
+XC3 OUT net6 cap_mim_2f0fF c_width=25e-6 c_length=8e-6
+XC1 OUT net5 cap_mim_2f0fF c_width=25e-6 c_length=8e-6
 XRFB G_OUT_P OUT VSS ppolyf_u_1k r_width=1e-6 r_length=76.45e-6 m=1 s=5
 .ends
 .subckt invertor VDD output In VSS

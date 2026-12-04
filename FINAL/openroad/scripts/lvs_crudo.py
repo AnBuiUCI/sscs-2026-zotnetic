@@ -14,8 +14,10 @@ B26_A, 0 V probes merged, simulation cards dropped). This one compares the two
 files AS THEIR TOOLS WROTE THEM, nothing rewritten in between. What makes that
 work is all on netgen's side:
 
-  * the setup: the PDK one plus `ppolyf_u` / 2k / 3k (gf180mcuD_setup_polyres)
-    and the two MIM terminals declared permutable;
+  * the setup: the PDK one plus `ppolyf_u` / 2k / 3k (gf180mcuD_setup_polyres).
+    The two MIM terminals are NOT permutable (they were until 2026-12-04, and
+    that hid a MIM wired upside down in COMP and OPAM_LIN -- #58): terminal 1
+    is the top plate, terminal 2 the bottom one, on both sides;
   * netgen removes the four 0 V `Vmeas` probes of WEIGHT by itself ("Removing
     zero-valued device vsrc ... makes a better match");
   * the top names differ (B26_A vs B26_A_19pin) and are named in the command.
@@ -50,7 +52,7 @@ def main() -> int:
         if not f.exists():
             sys.exit(f"missing {f}")
     WORK.mkdir(parents=True, exist_ok=True)
-    setup = L.setup_with_cap_permute(WORK, LAY, ESQ)
+    setup = L.setup_with_cap_permute(WORK, LAY, ESQ, permute_mim=False)
     r = subprocess.run(
         [L.NETGEN, "-batch", "lvs", f"{LAY} B26_A", f"{ESQ} {ESQ_TOP}",
          str(setup), str(RPT)],

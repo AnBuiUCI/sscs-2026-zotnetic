@@ -297,8 +297,8 @@ Flattening unmatched subcell Unnamed_3499 in circuit GRADIENT_NAV2_V3 (0)(12 ins
 Flattening unmatched subcell Unnamed_3579 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3611 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3524 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
-Flattening unmatched subcell Unnamed_3591 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3604 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
+Flattening unmatched subcell Unnamed_3591 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3554 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3584 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
 Flattening unmatched subcell Unnamed_3547 in circuit GRADIENT_NAV2_V3 (0)(12 instances)
@@ -354,79 +354,7 @@ Number of nets: 531                        |Number of nets: 531
 Resolving symmetries by property value.
 Resolving symmetries by pin name.
 Resolving symmetries by net name.
-Netlists match with 72 symmetries with property errors.
-OPAM_LIN_flat_4/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:1/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_8/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:2/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_2/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:3/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_10/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:4/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_4/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:1/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_8/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:2/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_2/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:3/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_10/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:4/OPAM_LIN:1/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_7/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:1/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_1/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:2/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_11/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:3/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_6/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:4/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_7/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:1/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_1/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:2/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_11/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:3/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_6/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:4/OPAM_LIN:8/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_0/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:2/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_5/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:1/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_3/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:3/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_9/cap_mim_2f0_m4m5_noshield:1 vs. GRADIENT2:4/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C3:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_0/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:2/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_5/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:1/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_3/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:3/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
-OPAM_LIN_flat_9/cap_mim_2f0_m4m5_noshield:0 vs. GRADIENT2:4/OPAM_LIN:2/sub_diff_2_LIN:2/cap_mim_2f0fF:C1:
- c_length circuit1: 8e-06   circuit2: 2.5e-05   (delta=103%, cutoff=1%)
- c_width circuit1: 2.5e-05   circuit2: 8e-06   (delta=103%, cutoff=1%)
+Netlists match with 72 symmetries.
 
 Subcircuit pins:
 Circuit 1: GRADIENT_NAV2_V3                |Circuit 2: GRADIENT_NAV2_V3                
@@ -512,42 +440,42 @@ a_41770_50581#                             |(no pin, node is GRADIENT2:2/dummy_2
 a_41770_46457#                             |(no pin, node is GRADIENT2:1/dummy_22)     
 a_41770_63817#                             |(no pin, node is GRADIENT2:3/dummy_22)     
 a_41770_67941#                             |(no pin, node is GRADIENT2:4/dummy_22)     
-a_18290_72481#                             |(no pin, node is GRADIENT2:4/dummy_19)     
-a_18290_42917#                             |(no pin, node is GRADIENT2:1/dummy_19)     
-a_18290_55121#                             |(no pin, node is GRADIENT2:2/dummy_19)     
-a_18290_60277#                             |(no pin, node is GRADIENT2:3/dummy_19)     
-a_64546_55121#                             |(no pin, node is GRADIENT2:2/dummy_27)     
-a_64546_42917#                             |(no pin, node is GRADIENT2:1/dummy_27)     
-a_64546_60277#                             |(no pin, node is GRADIENT2:3/dummy_27)     
-a_64546_72481#                             |(no pin, node is GRADIENT2:4/dummy_27)     
-a_41362_55121#                             |(no pin, node is GRADIENT2:2/dummy_23)     
-a_41362_42917#                             |(no pin, node is GRADIENT2:1/dummy_23)     
-a_41362_60277#                             |(no pin, node is GRADIENT2:3/dummy_23)     
-a_41362_72481#                             |(no pin, node is GRADIENT2:4/dummy_23)     
-a_6998_72481#                              |(no pin, node is GRADIENT2:4/dummy_20)     
-a_6998_42917#                              |(no pin, node is GRADIENT2:1/dummy_20)     
-a_6998_55121#                              |(no pin, node is GRADIENT2:2/dummy_20)     
-a_6998_60277#                              |(no pin, node is GRADIENT2:3/dummy_20)     
-a_53254_55121#                             |(no pin, node is GRADIENT2:2/dummy_28)     
-a_53254_42917#                             |(no pin, node is GRADIENT2:1/dummy_28)     
-a_53254_60277#                             |(no pin, node is GRADIENT2:3/dummy_28)     
-a_53254_72481#                             |(no pin, node is GRADIENT2:4/dummy_28)     
-a_30070_55121#                             |(no pin, node is GRADIENT2:2/dummy_24)     
-a_30070_42917#                             |(no pin, node is GRADIENT2:1/dummy_24)     
-a_30070_60277#                             |(no pin, node is GRADIENT2:3/dummy_24)     
-a_30070_72481#                             |(no pin, node is GRADIENT2:4/dummy_24)     
-a_6638_67941#                              |(no pin, node is GRADIENT2:4/dummy_21)     
-a_6638_46457#                              |(no pin, node is GRADIENT2:1/dummy_21)     
-a_6638_50581#                              |(no pin, node is GRADIENT2:2/dummy_21)     
-a_6638_63817#                              |(no pin, node is GRADIENT2:3/dummy_21)     
-a_52894_50581#                             |(no pin, node is GRADIENT2:2/dummy_29)     
-a_52894_46457#                             |(no pin, node is GRADIENT2:1/dummy_29)     
-a_52894_63817#                             |(no pin, node is GRADIENT2:3/dummy_29)     
-a_52894_67941#                             |(no pin, node is GRADIENT2:4/dummy_29)     
-a_29710_50581#                             |(no pin, node is GRADIENT2:2/dummy_25)     
-a_29710_46457#                             |(no pin, node is GRADIENT2:1/dummy_25)     
-a_29710_63817#                             |(no pin, node is GRADIENT2:3/dummy_25)     
-a_29710_67941#                             |(no pin, node is GRADIENT2:4/dummy_25)     
+a_6998_72481#                              |(no pin, node is GRADIENT2:4/dummy_19)     
+a_6998_42917#                              |(no pin, node is GRADIENT2:1/dummy_19)     
+a_6998_55121#                              |(no pin, node is GRADIENT2:2/dummy_19)     
+a_6998_60277#                              |(no pin, node is GRADIENT2:3/dummy_19)     
+a_53254_55121#                             |(no pin, node is GRADIENT2:2/dummy_27)     
+a_53254_42917#                             |(no pin, node is GRADIENT2:1/dummy_27)     
+a_53254_60277#                             |(no pin, node is GRADIENT2:3/dummy_27)     
+a_53254_72481#                             |(no pin, node is GRADIENT2:4/dummy_27)     
+a_30070_55121#                             |(no pin, node is GRADIENT2:2/dummy_23)     
+a_30070_42917#                             |(no pin, node is GRADIENT2:1/dummy_23)     
+a_30070_60277#                             |(no pin, node is GRADIENT2:3/dummy_23)     
+a_30070_72481#                             |(no pin, node is GRADIENT2:4/dummy_23)     
+a_6638_67941#                              |(no pin, node is GRADIENT2:4/dummy_20)     
+a_6638_46457#                              |(no pin, node is GRADIENT2:1/dummy_20)     
+a_6638_50581#                              |(no pin, node is GRADIENT2:2/dummy_20)     
+a_6638_63817#                              |(no pin, node is GRADIENT2:3/dummy_20)     
+a_52894_50581#                             |(no pin, node is GRADIENT2:2/dummy_28)     
+a_52894_46457#                             |(no pin, node is GRADIENT2:1/dummy_28)     
+a_52894_63817#                             |(no pin, node is GRADIENT2:3/dummy_28)     
+a_52894_67941#                             |(no pin, node is GRADIENT2:4/dummy_28)     
+a_29710_50581#                             |(no pin, node is GRADIENT2:2/dummy_24)     
+a_29710_46457#                             |(no pin, node is GRADIENT2:1/dummy_24)     
+a_29710_63817#                             |(no pin, node is GRADIENT2:3/dummy_24)     
+a_29710_67941#                             |(no pin, node is GRADIENT2:4/dummy_24)     
+a_18290_72481#                             |(no pin, node is GRADIENT2:4/dummy_21)     
+a_18290_42917#                             |(no pin, node is GRADIENT2:1/dummy_21)     
+a_18290_55121#                             |(no pin, node is GRADIENT2:2/dummy_21)     
+a_18290_60277#                             |(no pin, node is GRADIENT2:3/dummy_21)     
+a_64546_55121#                             |(no pin, node is GRADIENT2:2/dummy_29)     
+a_64546_42917#                             |(no pin, node is GRADIENT2:1/dummy_29)     
+a_64546_60277#                             |(no pin, node is GRADIENT2:3/dummy_29)     
+a_64546_72481#                             |(no pin, node is GRADIENT2:4/dummy_29)     
+a_41362_55121#                             |(no pin, node is GRADIENT2:2/dummy_25)     
+a_41362_42917#                             |(no pin, node is GRADIENT2:1/dummy_25)     
+a_41362_60277#                             |(no pin, node is GRADIENT2:3/dummy_25)     
+a_41362_72481#                             |(no pin, node is GRADIENT2:4/dummy_25)     
 a_88902_41474#                             |(no pin, node is GRADIENT2:1/dummy_30)     
 a_88902_51580#                             |(no pin, node is GRADIENT2:2/dummy_30)     
 a_88902_58946#                             |(no pin, node is GRADIENT2:3/dummy_30)     
@@ -703,6 +631,3 @@ Device classes B26_A and B26_A_19pin are equivalent.
 
 Final result: Circuits match uniquely.
 .
-
-The following cells had property errors:
- GRADIENT_NAV2_V3

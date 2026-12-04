@@ -1025,15 +1025,15 @@ sa=0 sb=0 sd=0
 model=nfet_06v0
 spiceprefix=X
 }
-C {symbols/cap_mim_2f0fF.sym} 800 -460 0 0 {name=C3
-W=8e-6
-L=25e-6
+C {symbols/cap_mim_2f0fF.sym} 800 -460 2 0 {name=C3
+W=25e-6
+L=8e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
 C {symbols/cap_mim_2f0fF.sym} 800 -360 0 0 {name=C1
-W=8e-6
-L=25e-6
+W=25e-6
+L=8e-6
 model=cap_mim_2f0fF
 spiceprefix=X
 m=1}
