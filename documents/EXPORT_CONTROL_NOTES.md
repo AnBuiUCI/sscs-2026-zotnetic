@@ -5,8 +5,11 @@ for project B26_A, required by the SSCS Chipathon organizers for the January
 2027 GF shuttle and linked from `info.yaml` (`project.export_control`).
 The `.docx` next to it is the editable source it was exported from.
 
-**Status: SIGNED** by the faculty advisor, Camilo Velez Cuervo, on behalf of
-The Regents of the University of California (12 November 2026).
+**Status: SIGNED by the University** (DocuSign, 19 November 2026): Grace Park,
+Assistant Director, Sponsored Projects, on behalf of The Regents of the
+University of California, after review by the UCI Office of Research export
+control office. It replaces the 12 November version signed by the faculty
+advisor. The `.docx` is the pre-signature source.
 
 ## What the chip is (facts behind the answers)
 
