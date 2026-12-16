@@ -77,7 +77,9 @@ hierarchically (magic extraction with the organizers' options, netgen against
 `B26_A_lvs_hier.spice`: *"Circuits match uniquely"*, no property errors). Its
 geometry is checked layer by layer against the flat layout it replaces
 (`FINAL/openroad/scripts/gds_jerarquico.py`): identical except for the MIM
-polarity fix below.
+polarity fix below. It is written with a database unit of 0.001 µm (issue #58,
+10 Dec); the script checks that every coordinate already sits on the 1 nm grid,
+so the conversion from the 0.0005 µm the DEF import produces moves nothing.
 
 **MIM polarity** (issue #58, 4 Dec): the MIM terminals are NOT declared
 permutable in LVS any more. Terminal 1 is the top plate, terminal 2 the

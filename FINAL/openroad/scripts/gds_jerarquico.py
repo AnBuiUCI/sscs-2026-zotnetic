@@ -238,6 +238,46 @@ def leer(path: Path) -> kdb.Layout:
     return ly
 
 
+#  The deliverable's database unit (issue #58, d-m-bailey 2026-12-10: "change
+#  the DBU ... to 0.001um"). The DEF-built layout comes out at 0.0005 um.
+DBU_ENTREGA = 0.001
+
+
+def a_dbu(ly: kdb.Layout, dbu: float) -> bool:
+    """Rescale `ly` to database unit `dbu`, refusing if anything would snap."""
+    k = round(dbu / ly.dbu)
+    if abs(k * ly.dbu - dbu) > 1e-12 or k < 1:
+        print(f"  dbu {ly.dbu} -> {dbu}: not an integer multiple")
+        return False
+    if k == 1:
+        return True
+    fuera = 0
+    for c in ly.each_cell():
+        for li in ly.layer_indexes():
+            for s in c.shapes(li).each():
+                if s.is_text():
+                    p = s.text.trans.disp
+                    fuera += bool(p.x % k or p.y % k)
+                elif s.is_path():
+                    pth = s.path
+                    fuera += any(p.x % k or p.y % k for p in pth.each_point()) or bool(pth.width % k)
+                else:
+                    fuera += any(p.x % k or p.y % k for p in s.polygon.each_point_hull())
+        for i in c.each_inst():
+            d = i.trans.disp
+            fuera += bool(d.x % k or d.y % k)
+            if i.is_regular_array():
+                fuera += any(v.x % k or v.y % k for v in (i.a, i.b))
+    if fuera:
+        print(f"  dbu {ly.dbu} -> {dbu}: {fuera} shapes/instances off the {dbu} um grid")
+        return False
+    antes = ly.dbu
+    ly.transform(kdb.ICplxTrans(1.0 / k))
+    ly.dbu = dbu
+    print(f"  dbu {antes} -> {dbu} um: every coordinate on the grid, lossless")
+    return True
+
+
 def main() -> int:
     WORK.mkdir(parents=True, exist_ok=True)
 
@@ -321,6 +361,8 @@ def main() -> int:
     if not ok:
         return 1
 
+    if not a_dbu(ly2, DBU_ENTREGA):
+        return 1
     ly2.write(str(OUT_GDS))
     n_inst = t2.child_instances()
     print(f"  {OUT_GDS.relative_to(ROOT)}: {ly2.cells()} cells, "
