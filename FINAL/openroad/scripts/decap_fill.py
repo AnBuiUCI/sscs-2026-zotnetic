@@ -113,7 +113,16 @@ IMP_ENC = 0.18      # NP.5di/PP.5di piden 0.16
 CO_S = 0.22
 NWELL_ENC = 0.50    # nwell sobre la difusion p
 NWELL_BORDE = 1.80  # nwell to tile edge: NW.2b_MV asks 1.7 um
-TAP_PITCH = 6.0
+#: Minimum distance between two taps of a strip. It was 6.0 with devices every
+#: 5.10 um, so every OTHER device went without its bottom tap -- half of what the
+#: foundry flagged as LU.3_MV / LU.4_MV. Now every device gets both of its taps.
+TAP_PITCH = 0.0
+#: The top tap (see `taps`): how much lower than its slot it goes, how far its
+#: riser sticks out of the pad on the outer side, and how far below the PCell
+#: top the S/D pad ends (measured: 0.58 -- the gate plate sits in between).
+TOP_TAP_DROP = 0.25
+RISER_FUERA = 0.25
+PAD_BAJO_TECHO = 0.58
 BAR = 0.40          # height of the horizontal VDD/VSS bars
 CARRIL = 0.60       # width of the vertical edge rails
 RISER_W = 0.50      # width of the wire climbing from gate to its bar
@@ -381,13 +390,39 @@ def _banda(layout, top, L, m1, y, w_gate, width, devices, name, idx,
         short, but `M1.2a` is checked on geometry and fires anyway.
         """
         last = -1e9
-        for a, b in sites:
-            if b - a < TAP_W or (a + b) / 2 - last < TAP_PITCH:
+        for a, b, *techo in sites:
+            if (a + b) / 2 - last < TAP_PITCH:
                 continue
             x = sn((a + b - TAP_W) / 2)
-            _tap(top, L, x, sn(y_tap), implant)
-            m1(x, min(y_tap, y_bar), x + TAP_W, max(y_tap + TAP_W, y_bar + BAR))
             last = (a + b) / 2
+            if b - a >= TAP_W:
+                _tap(top, L, x, sn(y_tap), implant)
+                m1(x, min(y_tap, y_bar), x + TAP_W, max(y_tap + TAP_W, y_bar + BAR))
+                continue
+            #  THE TOP TAP, over a 0.36 um S/D pad. It used to be SKIPPED here
+            #  (the site is narrower than the tap), so no device ever had one
+            #  and the foundry's LU.3_MV / LU.4_MV -- 15 um from every point of
+            #  a 5 V diffusion to a tap -- fired on every tall device
+            #  (sscs-chipathon-2026#210, 2026-12-16). Drawn where it fits:
+            #    * TOP_TAP_DROP lower than the strip slot, so its metal1 keeps
+            #      0.8 um from the bar above (in the slot it had 0.10);
+            #    * its metal1 is the tap's own square, which clears the gate
+            #      plate (0.07 um from the pad, at the top of the PCell) by
+            #      going ABOVE it;
+            #    * and it reaches the pad through a riser on the OUTER side of
+            #      the pad, 0.30 um from that gate plate.
+            #  Rows keep their height, so W and the device list do not change.
+            yt = sn(y_tap - TOP_TAP_DROP)
+            _tap(top, L, x, yt, implant)
+            m1(x, yt, x + TAP_W, yt + TAP_W)
+            y_pad_top = techo[0] if techo else y_bar + BAR - PAD_BAJO_TECHO
+            #  Not closer than 0.24 to the vertical edge lane (CLR..CLR+CARRIL):
+            #  on the die-margin tiles the PMOS starts only 0.3 um past it, and
+            #  the full 0.25 overhang put the riser 0.05 from it (M1.2a x7 on
+            #  the chip, none on a loose tile). Its right edge then goes to
+            #  pad + 0.18 -- 0.25 from the gate plate -- to keep >= 0.23 wide.
+            x_r0 = max(a - RISER_FUERA, CLR + CARRIL + 0.24)
+            m1(sn(x_r0), sn(y_pad_top - 0.30), sn(a + 0.18), yt + 0.20)
 
     def row(kind, y_base, y_sd, y_g):
         """A row of devices, with their metal1 stretched to the bars.
@@ -428,7 +463,7 @@ def _banda(layout, top, L, m1, y, w_gate, width, devices, name, idx,
         #    de puerta, que es de la net contraria.
         sd_sorted = sorted(sd, key=lambda b: b.left)
         interno = (sd_sorted[0].right, sd_sorted[-1].left)
-        over_pad = (sd_sorted[0].left, sd_sorted[0].right)
+        over_pad = (sd_sorted[0].left, sd_sorted[0].right)  # + its top, below
         x = x0
         sites, high_sites = [], []
         while x + bb.width() <= x1:
@@ -453,7 +488,8 @@ def _banda(layout, top, L, m1, y, w_gate, width, devices, name, idx,
                 m1(a0, min(b.bottom + dy, destino), a1, max(b.top + dy, destino))
             devices.append((kind, w_gate, L_CANAL))
             sites.append((interno[0] + dx, interno[1] + dx))
-            high_sites.append((over_pad[0] + dx, over_pad[1] + dx))
+            high_sites.append((over_pad[0] + dx, over_pad[1] + dx,
+                               sd_sorted[0].top + dy))
             x += bb.width() + DEVICE_GAP
         return sites, high_sites
 

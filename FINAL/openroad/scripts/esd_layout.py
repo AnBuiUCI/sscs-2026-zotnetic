@@ -12,10 +12,13 @@ the generator is left alone.
 
 WHAT IT DRAWS (see XSCHEM_v2/ESD_CDM.sch, which is the circuit):
 
-    PAD --[ R1: 5 x (1 x 10 um) unsilicided poly, in parallel ]-- CORE
-     |
-     +-- D1, D2  diode_nd2ps_06v0  anode VSS (substrate) -> cathode PAD
-     +-- D3, D4  diode_pd2nw_06v0  anode PAD -> cathode VDD (n-well)
+    PAD --[ R1: ppolyf_u 16 x 4 um ]-- CORE
+                                         |
+     D1..D4  diode_nd2ps_06v0  anode VSS (substrate) -> cathode CORE
+     D5..D8  diode_pd2nw_06v0  anode CORE -> cathode VDD (n-well)
+
+    (Until 2026-12-16 the diodes sat on PAD, before the resistor; the foundry
+    DRC flagged them under its IO pad rules -- see the ports, below.)
 
 Each diode is 10 x 5 um, so pj = 2*(10+5) = 30 um where the PDK asks for more
 than 25, and there are two per direction.
@@ -207,13 +210,13 @@ def via_stack(c, gf180, L, x, y, layers=("via1", "via2")):
             via_spacing=(VIA, VIA)))
 
 
-def label(c, L, name, x, y):
+def label(c, L, name, x, y, capas=None):
     """The port label, on metal1 drawing AND on the metal1 label layer.
 
     Both, because magic reads one and KLayout's LVS deck the other, and a port
     that only carries one of them matches in one tool and not the other.
     """
-    for layer in (L["metal1"], (34, 10)):
+    for layer in (capas or (L["metal1"], (34, 10))):
         c.shapes(c.kcl.layout.layer(*layer)).insert(
             kdb.DText(name, kdb.DTrans(kdb.DVector(x, y))))
 
@@ -236,6 +239,11 @@ Y_VDD = 27.0              # bottom of the VDD rail
 #: La resistencia, a la derecha de los cuatro diodos.
 RX = 55.0
 RY = 5.5
+#: Heights of the two metal2 runs that cross PAD and CORE over (see the ports).
+#: Both above the chip's own metal2 at x = 56.5 (which stops at y = 13.49) and
+#: inside the resistor heads' metal1 (y 5.55 .. 21.45).
+Y_CORE_RUN = 17.5
+Y_PAD_RUN = 20.5
 
 
 def build():
@@ -403,13 +411,48 @@ def build():
             x += DROP_PITCH
 
     #  --- the two signal ports, on metal3 and on the routing grid -----------
-    for name, x, y in (("PAD", on_track(DX + 3.0), Y_LINK),
-                       ("CORE", on_track(RX + R_L + 0.46), Y_LINK)):
-        via_stack(c, gf180, L, x, y)
+    #
+    #  ORDER PAD -> R1 -> diodes -> CORE (fab DRC, sscs-chipathon-2026#210,
+    #  2026-12-16: "try connecting the analog pad to the resistor before the
+    #  secondary esd diodes instead of after"; with the diodes on PAD the
+    #  foundry deck applies its IO pad rules, IO.1/IO.3, to them).
+    #
+    #  The PORTS STAY WHERE THEY WERE -- PAD on the left over the diode bar,
+    #  CORE on the right over the resistor's right head -- because the chip is
+    #  already routed to them. What changes is what is under each one:
+    #    * neither drops to metal1 any more (no via1 in their stacks);
+    #    * PAD runs in metal2 over the diodes to the resistor's RIGHT head;
+    #    * CORE runs in metal2 to the resistor's LEFT head, which the metal2
+    #      bar above already ties to the diodes.
+    #  Metal2 because the chip routes its own metal3 across this cell and
+    #  leaves metal2 almost free (measured over the eleven placements).
+    x_pad, x_core = on_track(DX + 3.0), on_track(RX + R_L + 0.46)
+    for x in (x_pad, x_core):
+        via_stack(c, gf180, L, x, Y_LINK, layers=("via2",))
+    x_rh = (RX + R_L + 0.06 + hr1 - 0.02) / 2      # right head metal1 centre
+    x_lh = (hl0 + 0.02 + RX - 0.06) / 2            # left head metal1 centre
+    h = PAD_SZ / 2
+    for x0, x1, y_run, x_drop in ((x_pad, x_rh, Y_PAD_RUN, x_rh),
+                                  (x_lh, x_core, Y_CORE_RUN, x_lh)):
+        x_port = x_pad if x_drop == x_rh else x_core
+        box(c, L["metal2"], x_port - h, Y_LINK - h, x_port + h, y_run + h)
+        box(c, L["metal2"], min(x0, x1) - h, y_run - h, max(x0, x1) + h, y_run + h)
+        box(c, L["metal1"], x_drop - h, y_run - h, x_drop + h, y_run + h)
+        c.add_ref(gf180.via_generator(
+            x_range=(x_drop - VIA / 2, x_drop + VIA / 2),
+            y_range=(y_run - VIA / 2, y_run + VIA / 2),
+            via_layer=L["via1"], via_size=(VIA, VIA),
+            via_enclosure=((PAD_SZ - VIA) / 2, (PAD_SZ - VIA) / 2),
+            via_spacing=(VIA, VIA)))
 
     #  --- labels ------------------------------------------------------------
-    label(c, L, "PAD", on_track(DX + 3.0), Y_LINK)
-    label(c, L, "CORE", on_track(RX + R_L + 0.46), Y_LINK)
+    #  PAD and CORE on METAL3: their stacks no longer reach metal1, and a
+    #  metal1 label there would name the diode bar (or the right head) instead
+    #  -- netgen then swaps PAD and CORE ("failed pin matching"). Metal3 is
+    #  also the layer the LEF already declares these two pins on.
+    m3_lbl = (L["metal3"], (42, 10))
+    label(c, L, "PAD", on_track(DX + 3.0), Y_LINK, m3_lbl)
+    label(c, L, "CORE", on_track(RX + R_L + 0.46), Y_LINK, m3_lbl)
     label(c, L, "VSS", W / 2, RAIL_W / 2)
     label(c, L, "VDD", W / 2, Y_VDD + RAIL_W / 2)
 
@@ -575,9 +618,9 @@ def write_lvs(path=None):
     #  que traerlos escritos uno a uno o el LVS no empareja.
     a, pj = D_WA * D_LA, 2 * (D_WA + D_LA)
     dio = "\n".join(
-        [f"D{i} VSS PAD diode_nd2ps_06v0 AREA={a:.0f}p PJ={pj:.0f}u"
+        [f"D{i} VSS CORE diode_nd2ps_06v0 AREA={a:.0f}p PJ={pj:.0f}u"
          for i in range(1, D_N + 1)] +
-        [f"D{i} PAD VDD diode_pd2nw_06v0 AREA={a:.0f}p PJ={pj:.0f}u"
+        [f"D{i} CORE VDD diode_pd2nw_06v0 AREA={a:.0f}p PJ={pj:.0f}u"
          for i in range(D_N + 1, 2 * D_N + 1)])
     #  1000 ohm/square is the sheet the KLayout deck uses for ppolyf_u_1k, and
     #  netgen is given the same number through gf180mcuD_setup_polyres.tcl.

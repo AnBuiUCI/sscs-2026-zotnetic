@@ -92,6 +92,27 @@ blocks rotated) and in the layout
 (`FINAL/openroad/scripts/mim_polaridad.py`, originals kept as `*.pre_mim.gds`),
 inside areas the chip router had already kept clear.
 
+**Foundry DRC** (sscs-chipathon-2026#210, 16 Dec): the fab's deck flagged rules
+the open KLayout deck does not check. All are fixed and re-checked with
+`FINAL/openroad/scripts/fab_rules.py`, which reproduces every flagged location
+on the previous GDS and reports 0 on the new one:
+* **MIMTM.10**: no Via3 may touch a MIM bottom plate. The *left* MIM of COMP and
+  OPAM_LIN reached its plate from below. Now a tab outside CAP_MK, Via4, a
+  Metal5 bridge and a Metal4 island down to the node, routed where the chip's
+  own routing leaves room (`mim_polaridad.py`).
+* **LU.3_MV / LU.4_MV** (a tap within 15 µm of every 5 V diffusion): the decap
+  tiles had a bottom tap on only every other device and never their top one
+  (`decap_fill.py`); same 156 transistors, now with both taps. Plus one n-well
+  tap in COMP.
+* **MSLOT.1_M2**: the north VDD pin landed on a solid 72 × 52 µm Metal2 plate;
+  it is now three 23 µm fingers (`gds_jerarquico.py`, `ranurar_m2`).
+* **IO.1 / IO.3**: `ESD_CDM` is now PAD → resistor → diodes → CORE, so the
+  diodes are no longer on the pad net (schematic `XSCHEM_v2/ESD_CDM.sch` and
+  `esd_layout.py`; the pins did not move).
+
+Sign-off DRC is clean in both modes, hierarchical and raw LVS match uniquely, and
+the schematic-vs-layout simulation still agrees at 100 %.
+
 The final schematic is `FINAL/XSCHEM/B26_A.sch` (core: `FINAL/XSCHEM_v3/GRADIENT_NAV2_V3.sch`).
 Its netlist, exactly as xschem writes it, and the netlist magic extracts from
 `B26_A_hier.gds`, unedited, also pass netgen with *"Circuits match uniquely"*

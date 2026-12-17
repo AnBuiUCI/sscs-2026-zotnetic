@@ -82,14 +82,20 @@ value="
 * contra los 6.457 de su celda, sin la MSLOT.1 que arrastran las tres variantes
 * suyas.
 * ---------------------------------------------------------------------------
-D1 VSS PAD diode_nd2ps_06v0 AREA=100p PJ=40u
-D2 VSS PAD diode_nd2ps_06v0 AREA=100p PJ=40u
-D3 VSS PAD diode_nd2ps_06v0 AREA=100p PJ=40u
-D4 VSS PAD diode_nd2ps_06v0 AREA=100p PJ=40u
-D5 PAD VDD diode_pd2nw_06v0 AREA=100p PJ=40u
-D6 PAD VDD diode_pd2nw_06v0 AREA=100p PJ=40u
-D7 PAD VDD diode_pd2nw_06v0 AREA=100p PJ=40u
-D8 PAD VDD diode_pd2nw_06v0 AREA=100p PJ=40u
+* ORDER (fab DRC, issue sscs-chipathon-2026#210, 2026-12-16): PAD -> R1 -> diodes
+* -> CORE. The resistor comes FIRST and the eight diodes sit on the CORE side.
+* With the diodes on PAD the foundry deck applies its IO pad rules (guard rings,
+* IO.1/IO.3) to them, and a CDM network is meant to limit the current with the
+* resistor before the secondary clamp anyway.
+* ---------------------------------------------------------------------------
+D1 VSS CORE diode_nd2ps_06v0 AREA=100p PJ=40u
+D2 VSS CORE diode_nd2ps_06v0 AREA=100p PJ=40u
+D3 VSS CORE diode_nd2ps_06v0 AREA=100p PJ=40u
+D4 VSS CORE diode_nd2ps_06v0 AREA=100p PJ=40u
+D5 CORE VDD diode_pd2nw_06v0 AREA=100p PJ=40u
+D6 CORE VDD diode_pd2nw_06v0 AREA=100p PJ=40u
+D7 CORE VDD diode_pd2nw_06v0 AREA=100p PJ=40u
+D8 CORE VDD diode_pd2nw_06v0 AREA=100p PJ=40u
 XR1 CORE PAD VDD ppolyf_u r_width=16e-6 r_length=4e-6 m=1 s=1
 "}
 C {devices/ipin.sym} -400 0 0 0 {name=p1 lab=PAD}

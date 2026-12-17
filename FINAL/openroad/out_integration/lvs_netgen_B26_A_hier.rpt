@@ -479,9 +479,9 @@ Subcircuit pins:
 Circuit 1: ESD_CDM                         |Circuit 2: ESD_CDM                         
 -------------------------------------------|-------------------------------------------
 VSS                                        |VSS                                        
-CORE                                       |CORE                                       
-VDD                                        |VDD                                        
 PAD                                        |PAD                                        
+VDD                                        |VDD                                        
+CORE                                       |CORE                                       
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes ESD_CDM and ESD_CDM are equivalent.
