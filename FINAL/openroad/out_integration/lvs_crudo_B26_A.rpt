@@ -513,6 +513,19 @@ CORE                                       |CORE
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes ESD_CDM and ESD_CDM are equivalent.
+
+Circuit 1 cell rm2 and Circuit 2 cell rm2 are black boxes.
+Warning: Equate pins:  cell rm2 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell rm2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: rm2                             |Circuit 2: rm2                             
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rm2 and rm2 are equivalent.
 Flattening unmatched subcell GRADIENT_NAV2_V3_DECAP in circuit B26_A (0)(1 instance)
 
 Cell B26_A (0) disconnected node: XN_IN
@@ -521,62 +534,12 @@ Cell B26_A (0) disconnected node: YN_IN
 Cell B26_A (0) disconnected node: YP_IN
 Cell B26_A (0) disconnected node: ZN_IN
 Cell B26_A (0) disconnected node: ZP_IN
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Removing zero-valued device r from cell B26_A (0) makes a better match
-Making another compare attempt.
-
-Cell B26_A (0) disconnected node: XN_IN
-Cell B26_A (0) disconnected node: XP_IN
-Cell B26_A (0) disconnected node: YN_IN
-Cell B26_A (0) disconnected node: YP_IN
-Cell B26_A (0) disconnected node: ZN_IN
-Cell B26_A (0) disconnected node: ZP_IN
+Cell B26_A_19pin (1) disconnected node: XN_IN
+Cell B26_A_19pin (1) disconnected node: XP_IN
+Cell B26_A_19pin (1) disconnected node: YN_IN
+Cell B26_A_19pin (1) disconnected node: YP_IN
+Cell B26_A_19pin (1) disconnected node: ZN_IN
+Cell B26_A_19pin (1) disconnected node: ZP_IN
 Class B26_A (0):  Merged 74 parallel devices.
 Class B26_A_19pin (1):  Merged 154 parallel devices.
 Cell B26_A (0) disconnected node: XN_IN
@@ -585,6 +548,12 @@ Cell B26_A (0) disconnected node: YN_IN
 Cell B26_A (0) disconnected node: YP_IN
 Cell B26_A (0) disconnected node: ZN_IN
 Cell B26_A (0) disconnected node: ZP_IN
+Cell B26_A_19pin (1) disconnected node: XN_IN
+Cell B26_A_19pin (1) disconnected node: XP_IN
+Cell B26_A_19pin (1) disconnected node: YN_IN
+Cell B26_A_19pin (1) disconnected node: YP_IN
+Cell B26_A_19pin (1) disconnected node: ZN_IN
+Cell B26_A_19pin (1) disconnected node: ZP_IN
 Subcircuit summary:
 Circuit 1: B26_A                           |Circuit 2: B26_A_19pin                     
 -------------------------------------------|-------------------------------------------
@@ -592,16 +561,19 @@ GRADIENT_NAV2_V3 (1)                       |GRADIENT_NAV2_V3 (1)
 pfet_06v0 (76->1)                          |pfet_06v0 (76->1)                          
 nfet_06v0 (80->1)                          |nfet_06v0 (80->1)                          
 ESD_CDM (11)                               |ESD_CDM (11)                               
-Number of devices: 14                      |Number of devices: 14                      
-Number of nets: 138                        |Number of nets: 138                        
+rm2 (48)                                   |rm2 (48)                                   
+Number of devices: 62                      |Number of devices: 62                      
+Number of nets: 186                        |Number of nets: 186                        
 ---------------------------------------------------------------------------------------
-Netlists match uniquely with port errors.
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: B26_A                           |Circuit 2: B26_A_19pin                     
 -------------------------------------------|-------------------------------------------
-VDD                                        |VDD                                        
 VSS                                        |VSS                                        
+VDD                                        |VDD                                        
 XP_OUT                                     |XP_OUT                                     
 XN_OUT                                     |XN_OUT                                     
 YP_OUT                                     |YP_OUT                                     
@@ -619,12 +591,60 @@ X                                          |X
 Y                                          |Y                                          
 S1N                                        |S1N                                        
 Z                                          |Z                                          
-XN_IN                                      |(no matching pin)                          
-XP_IN                                      |(no matching pin)                          
-YN_IN                                      |(no matching pin)                          
-YP_IN                                      |(no matching pin)                          
-ZN_IN                                      |(no matching pin)                          
-ZP_IN                                      |(no matching pin)                          
+XN_OE                                      |XN_OE                                      
+XP_OE                                      |XP_OE                                      
+YN_OE                                      |YN_OE                                      
+YP_OE                                      |YP_OE                                      
+ZN_OE                                      |ZN_OE                                      
+ZP_OE                                      |ZP_OE                                      
+XN_CS                                      |XN_CS                                      
+XN_IE                                      |XN_IE                                      
+XN_PD                                      |XN_PD                                      
+XN_PDRV0                                   |XN_PDRV0                                   
+XN_PDRV1                                   |XN_PDRV1                                   
+XN_PU                                      |XN_PU                                      
+XN_SL                                      |XN_SL                                      
+XP_CS                                      |XP_CS                                      
+XP_IE                                      |XP_IE                                      
+XP_PD                                      |XP_PD                                      
+XP_PDRV0                                   |XP_PDRV0                                   
+XP_PDRV1                                   |XP_PDRV1                                   
+XP_PU                                      |XP_PU                                      
+XP_SL                                      |XP_SL                                      
+YN_CS                                      |YN_CS                                      
+YN_IE                                      |YN_IE                                      
+YN_PD                                      |YN_PD                                      
+YN_PDRV0                                   |YN_PDRV0                                   
+YN_PDRV1                                   |YN_PDRV1                                   
+YN_PU                                      |YN_PU                                      
+YN_SL                                      |YN_SL                                      
+YP_CS                                      |YP_CS                                      
+YP_IE                                      |YP_IE                                      
+YP_PD                                      |YP_PD                                      
+YP_PDRV0                                   |YP_PDRV0                                   
+YP_PDRV1                                   |YP_PDRV1                                   
+YP_PU                                      |YP_PU                                      
+YP_SL                                      |YP_SL                                      
+ZN_CS                                      |ZN_CS                                      
+ZN_IE                                      |ZN_IE                                      
+ZN_PD                                      |ZN_PD                                      
+ZN_PDRV0                                   |ZN_PDRV0                                   
+ZN_PDRV1                                   |ZN_PDRV1                                   
+ZN_PU                                      |ZN_PU                                      
+ZN_SL                                      |ZN_SL                                      
+ZP_CS                                      |ZP_CS                                      
+ZP_IE                                      |ZP_IE                                      
+ZP_PD                                      |ZP_PD                                      
+ZP_PDRV0                                   |ZP_PDRV0                                   
+ZP_PDRV1                                   |ZP_PDRV1                                   
+ZP_PU                                      |ZP_PU                                      
+ZP_SL                                      |ZP_SL                                      
+XN_IN                                      |XN_IN                                      
+XP_IN                                      |XP_IN                                      
+YN_IN                                      |YN_IN                                      
+YP_IN                                      |YP_IN                                      
+ZN_IN                                      |ZN_IN                                      
+ZP_IN                                      |ZP_IN                                      
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes B26_A and B26_A_19pin are equivalent.

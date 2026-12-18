@@ -39,7 +39,7 @@ three digital pins.
 | Top cell / GDS | `B26_A` · `FINAL/openroad/out_integration/B26_A_hier.gds` (hierarchical, no density fill: the organizers add the fill at integration) |
 | Navigator core | `GRADIENT_NAV2_V3`, 460.9 × 387.0 µm |
 | Supply / power | 5.0 V · ~74 mW |
-| Pins | 19: S1P…S4N (8 analog sensor inputs), X Y Z (3 analog test points), XP XN YP YN ZP ZN (6 digital outputs), VDD, VSS |
+| Pins | 19: S1P…S4N (8 analog sensor inputs), X Y Z (3 analog test points), XP XN YP YN ZP ZN (6 digital outputs), VDD, VSS. The top cell has the 73 ports of the padring DEF (see Top-level ports) |
 | Pin list | [`info.yaml`](info.yaml) · export control: [`documents/`](documents/) |
 
 <img src="FINAL/reportes/figuras/layout_GRADIENT_NAV2_V3.png" width="420">
@@ -112,6 +112,16 @@ on the previous GDS and reports 0 on the new one:
 
 Sign-off DRC is clean in both modes, hierarchical and raw LVS match uniquely, and
 the schematic-vs-layout simulation still agrees at 100 %.
+
+**Top-level ports** (issue #58, 17 Dec): `B26_A` carries the 73 ports of the
+padring DEF, in the order of the organizers' `B26_A_stub.spice`. Besides the 19
+design pins, each of the six digital pads (`gf180mcu_fd_io__bi_t`) brings
+`<sig>_OUT` (terminal A, driven by the core), `<sig>_IN` (terminal Y, unused)
+and eight control pins, tied to fixed rails: OE to VDD, and CS IE PD PDRV0
+PDRV1 PU SL to VSS. Each tie goes through an `rm2` metal resistor, a
+1 × 0.38 µm piece of its Metal2 stub (about 0.24 Ω), so every port is its own
+net in LVS. They are in the layout (`gds_jerarquico.py`, `resistir_ties`) and
+in the schematic (`FINAL/XSCHEM/B26_A.sch`).
 
 The final schematic is `FINAL/XSCHEM/B26_A.sch` (core: `FINAL/XSCHEM_v3/GRADIENT_NAV2_V3.sch`).
 Its netlist, exactly as xschem writes it, and the netlist magic extracts from

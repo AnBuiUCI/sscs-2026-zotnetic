@@ -44,7 +44,7 @@ value="
 *
 * The sheet is 1 kohm/sq and not 3 k because that is the HRES implant this
 * shuttle runs (`Resistor HRES | 1k`, integration README). NOTHING IS REDRAWN
-* for it: in the PDK's LVS deck the three values are a switch and not a layer
+* for it: in the PDK LVS deck the three values are a switch and not a layer
 * -- `case POLY_RES when '1k'` over the same RES_MK on the same poly -- so the
 * same five bodies just come out at 400 ohm instead of 1.3 k. Eight times the
 * floor either way, which is why this cell needed no redesign while OPAM_LIN,

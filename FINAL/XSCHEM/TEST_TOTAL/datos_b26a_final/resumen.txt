@@ -9,7 +9,7 @@ ancho  (2 % dR/R, X-Z plane, 361 points)
   X  max |esq - lay| =    0.120 mV
   Y  max |esq - lay| =    0.120 mV
   Z  max |esq - lay| =    0.258 mV
-  supply current  esq 14.7521 mA   lay 14.7300 mA   (max diff 904.52 uA)
+  supply current  esq 14.7521 mA   lay 14.7541 mA   (max diff 7.14 uA)
 
 fino  (50 ppm dR/R, X-Z plane, 361 points)
   XP  same logic level 100.00 %
@@ -22,7 +22,7 @@ fino  (50 ppm dR/R, X-Z plane, 361 points)
   X  max |esq - lay| =    0.120 mV
   Y  max |esq - lay| =    0.120 mV
   Z  max |esq - lay| =    0.073 mV
-  supply current  esq 14.9711 mA   lay 14.9750 mA   (max diff 916.74 uA)
+  supply current  esq 14.9711 mA   lay 14.9730 mA   (max diff 2.11 uA)
 
 plano_xy  (2 % dR/R, X-Y plane, 361 points)
   XP  same logic level 100.00 %
@@ -35,5 +35,5 @@ plano_xy  (2 % dR/R, X-Y plane, 361 points)
   X  max |esq - lay| =    0.073 mV
   Y  max |esq - lay| =    0.120 mV
   Z  max |esq - lay| =    0.190 mV
-  supply current  esq 14.7286 mA   lay 14.6490 mA   (max diff 909.35 uA)
+  supply current  esq 14.7286 mA   lay 14.7307 mA   (max diff 7.27 uA)
 

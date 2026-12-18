@@ -3,8 +3,9 @@
 * magic's output copied byte for byte; nothing in it is edited.
 *
 * B26_A has 73 ports: the 19 of the design plus the pad-control pins of the six
-* digital pads. Inside the layout those are tied to VDD (*_OE) or to VSS (CS, IE,
-* PD, PDRV0, PDRV1, PU, SL) -- netgen reports them as shorted -- so here they go
+* digital pads. Inside the layout those are tied, each through a 1 um rm2 on its
+* Metal2 stub, to VDD (*_OE) or to VSS (CS, IE,
+* PD, PDRV0, PDRV1, PU, SL), so here they go
 * to the same supply. The six *_IN are unconnected in the layout (the input
 * buffers of output pads) and are left as their own nodes with 1 Gohm to ground.
 .include ../../openroad/out_integration/B26_A_hier_extracted.spice

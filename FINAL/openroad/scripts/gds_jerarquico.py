@@ -330,6 +330,57 @@ def ranurar_m2(ly: kdb.Layout, top: kdb.Cell) -> int:
     return n_slots
 
 
+#  TIE-OFF RESISTORS (issue #58, d-m-bailey 2026-12-17): the top-level netlist
+#  must carry every port of the DEF, and "in analog designs, if you tie these
+#  to power or ground, add a small metal resistor". The 48 control pins of the
+#  six bi_t pads (OE to VDD, the other seven to VSS) were plain Metal2 stubs
+#  into the supply rings, so in LVS they were the SAME net as VDD/VSS and the
+#  port list could not hold them. Each stub now carries an `rm2`: a 1 um piece
+#  of the stub marked RESDEF (110/5) + MET2RES (110/12) -- the two layers
+#  magic writes for its own rm2, and the ones it needs to read one back
+#  (`layer rm2 MET2 and RESDEF and MET2RES`). About 0.24 ohm. No shape moves.
+#  It sits between the pin (the label, 0..1 um from the edge) and the stub's
+#  first via (>= 4.8 um in), so the pin is on one terminal and the rail on the
+#  other. `<sig>_IN` (pad terminal Y) and `<sig>_OUT` (A) are not tie-offs.
+RM_LAYERS = ((110, 5), (110, 12))
+RM_DESDE, RM_LARGO = 1.2, 1.0          # um from the user-area edge, and length
+PADFRAME_YAML = ROOT / "padframe" / "B26_A_interface.yaml"
+
+
+def resistir_ties(ly: kdb.Layout, top: kdb.Cell) -> int:
+    """Marks an rm2 on each tie-off stub; returns how many."""
+    import yaml
+    spec = yaml.safe_load(PADFRAME_YAML.read_text())
+    lado = float(spec["size_microns"][0])
+    m2 = kdb.Region(top.begin_shapes_rec(ly.layer(*M2_LAYER))).merged()
+    textos_top = {s.text.string: s.text.trans.disp.to_dtype(ly.dbu)
+                  for li in ly.layer_indexes() for s in top.shapes(li).each()
+                  if s.is_text()}
+    n = 0
+    for p in spec["pins"]:
+        if p["cell"] != "gf180mcu_fd_io__bi_t" or p["cell_terminal"] in ("A", "Y"):
+            continue
+        x0, y0, x1, y1 = (v / 200.0 for v in p["rectangles"][0]["translated_user"])
+        if x0 == 0.0:                                   # west edge
+            caja = kdb.DBox(RM_DESDE, y0, RM_DESDE + RM_LARGO, y1)
+            vecindad = caja.enlarged(0.0, 0.25)
+        else:                                           # north edge
+            caja = kdb.DBox(x0, lado - RM_DESDE - RM_LARGO, x1, lado - RM_DESDE)
+            vecindad = caja.enlarged(0.25, 0.0)
+        ci = kdb.Region(caja.to_itype(ly.dbu))
+        #  The stub must cover the whole box, and be the ONLY Metal2 around it.
+        if (ci - m2).area() or (m2 & kdb.Region(vecindad.to_itype(ly.dbu))).area() != ci.area():
+            sys.exit(f"  rm2 on {p['project_pin']}: the stub is not where expected {caja}")
+        t = textos_top.get(p["project_pin"])
+        if t is None or caja.contains(t):
+            sys.exit(f"  rm2 on {p['project_pin']}: pin label missing or inside the resistor")
+        for l in RM_LAYERS:
+            top.shapes(ly.layer(*l)).insert(ci)
+        n += 1
+    print(f"  tie-offs: {n} rm2 of {RM_LARGO} um on their Metal2 stubs (110/5 + 110/12)")
+    return n
+
+
 #  The deliverable's database unit (issue #58, d-m-bailey 2026-12-10: "change
 #  the DBU ... to 0.001um"). The DEF-built layout comes out at 0.0005 um.
 DBU_ENTREGA = 0.001
@@ -459,6 +510,8 @@ def main() -> int:
     #  After the comparison: the slots are a deliberate edit of the finished
     #  top (see ranurar_m2), checked by DRC and LVS like everything else.
     ranurar_m2(ly2, t2)
+    if resistir_ties(ly2, t2) != 48:
+        return 1
     if not a_dbu(ly2, DBU_ENTREGA):
         return 1
     ly2.write(str(OUT_GDS))

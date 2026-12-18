@@ -1,5 +1,16 @@
 * DUT = the FINAL schematic, XSCHEM/B26_A_19pin.sch (B26_A.sch in the repo), exactly as xschem writes it
 * (run_b26a_final.sh exports it with top_is_subckt=1; the file is not edited).
-* .subckt B26_A_19pin S1P S1N S2P S2N S3P S3N S4P S4N XP_OUT X XN_OUT YP_OUT Y YN_OUT ZP_OUT Z ZN_OUT VDD VSS
+* Its 73 ports are the organizers' B26_A_stub.spice, in that order -- the same
+* as the layout's, so the two DUTs are wired identically (see dut_lay.spice):
+* the 48 pad-control pins go to the rail their rm2 already ties them to.
 .include ../simulation/lvs/B26_A_19pin.spice
-XDUT S1P S1N S2P S2N S3P S3N S4P S4N XP X XN YP Y YN ZP Z ZN VDDD GND B26_A_19pin
+XDUT S1N S1P S2N S2P S3N S3P S4N S4P VDDD GND X GND GND nc_XN_IN VDDD XN GND GND GND GND
++ GND GND GND nc_XP_IN VDDD XP GND GND GND GND GND Y GND GND nc_YN_IN VDDD YN GND GND GND
++ GND GND GND GND nc_YP_IN VDDD YP GND GND GND GND GND Z GND GND nc_ZN_IN VDDD ZN GND GND
++ GND GND GND GND GND nc_ZP_IN VDDD ZP GND GND GND GND GND B26_A_19pin
+Rnc_XN nc_XN_IN 0 1G
+Rnc_XP nc_XP_IN 0 1G
+Rnc_YN nc_YN_IN 0 1G
+Rnc_YP nc_YP_IN 0 1G
+Rnc_ZN nc_ZN_IN 0 1G
+Rnc_ZP nc_ZP_IN 0 1G
